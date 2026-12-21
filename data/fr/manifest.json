@@ -5,7 +5,7 @@
   "language": "fr",
   "source": "LanguageTool",
   "license": "LGPL-2.1 / CC-BY-SA-4.0 / MPL-2.0",
-  "provenance": "Copied from upstream LanguageTool 6.6 data (December 2026)",
+  "provenance": "Copied from upstream LanguageTool 6.8 data (December 2026)",
   "files": {
     "LICENSE-LanguageTool.txt": {
       "size": 26706,
@@ -32,8 +32,8 @@
       "sha256": "89843ed11e36eb9e95909fe4145c525880434e855e5a56bbd47ad0e00007b065"
     },
     "disambiguation-global.xml": {
-      "size": 45023,
-      "sha256": "ce4745e1706bc21276213f7b0068216c59550970b3fa4dfd217a022a20e75a98"
+      "size": 45073,
+      "sha256": "95be46356c392de7bcefcf87cc169e331507d2895a080ee009ea6388988cda03"
     },
     "disambiguation.xml": {
       "size": 443255,
@@ -88,16 +88,16 @@
       "sha256": "44204d48d135e67086fb7ff879f346481b31585213e17d5d62faa1b6c2253058"
     },
     "grammar.xml": {
-      "size": 9056524,
-      "sha256": "6b17081d9ebfeb25ad034e666949e82c11f198aa5b8ba3e98eddc37aa650c7cf"
+      "size": 9056623,
+      "sha256": "5e6706b547890f618ce17246fb3babb95227b4567383436d55b4cc056f7d6a5f"
     },
     "hyphenated_words.txt": {
       "size": 200016,
       "sha256": "3624d33bc441483fe0ce2b8f2ac07f38d257c65474ae9a0fd3d0a3d317a5f3c3"
     },
     "multiwords.txt": {
-      "size": 109904,
-      "sha256": "aacbb989c6b4d061af1c151b62529304ef03eaa3183260c20baee3df4274a433"
+      "size": 109925,
+      "sha256": "8ab8c070d0eb2e139b62cce023e9bb619fe652cbad82b7c319c24fa77081a2e4"
     },
     "removed.txt": {
       "size": 242,
@@ -116,8 +116,8 @@
       "sha256": "5746fe9aedececf1874ec080035c043e490c3f8cff4aa175ed0dc5007e6b27b3"
     },
     "segment.srx": {
-      "size": 209197,
-      "sha256": "1ed52da94a5ba2a0a9887aae4d53edf77d447f8da146d6776dffb09976eea4bb"
+      "size": 213633,
+      "sha256": "746cd57ee0be4a962875d4d3855f29cb1c3ab5daca5641de25d599ea055d64da"
     },
     "spelling_global.txt": {
       "size": 474128,

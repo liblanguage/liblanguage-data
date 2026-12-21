@@ -17,8 +17,10 @@ upstream license notices) for each supported language:
 | English | `data/en/` | LanguageTool English + OpenNLP models + variant extras |
 | French | `data/fr/` | LanguageTool French + dictionaries/speller data |
 
-The current snapshot is **LanguageTool 6.6 (December 2026)**, tagged
-`data-2026.12`.
+The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
+`data-2026.12-lt68` (based on the previous `data-2026.12` snapshot plus the
+LanguageTool 6.8 rule/resource updates and post-6.8 upstream fixes already
+present for several languages).
 
 ## Usage
 
@@ -46,7 +48,7 @@ them by hand. Use `scripts/lt_data.py` to record source/license/provenance
 manifests and to import updated LanguageTool resources:
 
 ```console
-$ python3 scripts/lt_data.py import --lang fr --lt-root /path/to/LanguageTool-6.6 --data-dir data/fr --force
+$ python3 scripts/lt_data.py import --lang fr --lt-root /path/to/LanguageTool-6.8 --data-dir data/fr --force
 $ python3 scripts/lt_data.py verify data/fr
 ```
 

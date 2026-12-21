@@ -5,7 +5,7 @@
   "language": "en",
   "source": "LanguageTool",
   "license": "LGPL-2.1",
-  "provenance": "Copied from upstream LanguageTool data (December 2026)",
+  "provenance": "Copied from upstream LanguageTool 6.8 data (December 2026)",
   "files": {
     "LICENSE-LanguageTool.txt": {
       "size": 26432,
@@ -40,8 +40,8 @@
       "sha256": "7892dccc45b0470f77f4b60d27e95cd91879885f48c0eb55a3885a2a2ba08b6a"
     },
     "compounds.txt": {
-      "size": 142749,
-      "sha256": "31897d4fc1e8002c523dd5d30ccbf85df8c78ec21dee57905194a134d1be0f77"
+      "size": 142748,
+      "sha256": "be0a491fba8bf0b8c8c4d5e4b5b3f8c6cc4bef6264c69dc3a5d918691fc1657d"
     },
     "contractions.txt": {
       "size": 2927,
@@ -56,8 +56,8 @@
       "sha256": "2f4d8329de649f1a5b3f6d9b116d8396b34f2efcf2d1b61cfa8056e16d42a952"
     },
     "diacritics.txt": {
-      "size": 35217,
-      "sha256": "98be0e8d11abe87cbcf80ff552cef5ff689813ebef4ac94ade1250b4cd117cad"
+      "size": 35462,
+      "sha256": "116f50bf038c50dcdc425fb877a3b2ed3476d9afb337914f4fc13c08871a2a39"
     },
     "disambiguation-global.xml": {
       "size": 46111,
@@ -66,6 +66,10 @@
     "disambiguation.xml": {
       "size": 840186,
       "sha256": "61b02a3b577c03e7a1197968238404f56915fcb862096fbf745ab3b3c77f7edc"
+    },
+    "do-not-synthesize.txt": {
+      "size": 461,
+      "sha256": "77a8448dd1175c3a874f8fea039419043c5029b47c11d53643ccd935a0d09f50"
     },
     "en-US-GB.txt": {
       "size": 116515,
@@ -128,8 +132,8 @@
       "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
     },
     "replace.txt": {
-      "size": 9821,
-      "sha256": "0d5a0fc387d48a2437e7a7980d7227bfa2772b6e8324b2653c6288e046056858"
+      "size": 9845,
+      "sha256": "0441eed8b4143cae9e9ef2cc213da65eb3c9602f1f8dd970a90ac197488083a0"
     },
     "replace_custom.txt": {
       "size": 432,
@@ -152,8 +156,8 @@
       "sha256": "cadc8c71f3d569260462d5877e36a93fe0a636b79d2d753e8170124c1224503b"
     },
     "style.xml": {
-      "size": 763626,
-      "sha256": "466f0afc87aef518c913d66bffa6739f52155dde084b9c1074b4896fdb247ee7"
+      "size": 763549,
+      "sha256": "8ce7467ecb838255ede0be6e0fe32040b1598e96c2a0c8003ce1b8fcf26638cd"
     },
     "synonyms.txt": {
       "size": 2070,
@@ -172,8 +176,8 @@
       "sha256": "8aa69517b8aab6a8b75238ae6d95fcf46ba3c927de9e7338a2aa2fb5c3cac60a"
     },
     "wrongWordInContext.txt": {
-      "size": 2571,
-      "sha256": "64ef8813f5bcf9f5855dad2540e390fcd12b4545b942646379df66d6bea95671"
+      "size": 2576,
+      "sha256": "784ac0287d6a31cb142cb6c12de25b700099c3b4ecc02be4231ef0e278b5e87d"
     },
     "en-AU/grammar.xml": {
       "size": 9223,
@@ -192,8 +196,8 @@
       "sha256": "a4612d53f2445b5daf23cc959c9b26746c3d53df277f6e7704954ae1a7aa0b78"
     },
     "en-GB/style.xml": {
-      "size": 30586,
-      "sha256": "5902ad81d634b2cd07d0cc0b30f07d7b5443ac5a71417f26c2ce3b3a28e670bd"
+      "size": 30583,
+      "sha256": "fd3b38aa4d27c15417c4d8cee80c5e13057d573ca3ae2f880d5a0d0ab24fb8c8"
     },
     "en-NZ/grammar.xml": {
       "size": 9223,

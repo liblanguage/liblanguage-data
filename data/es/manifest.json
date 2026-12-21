@@ -5,7 +5,7 @@
   "language": "es",
   "source": "LanguageTool",
   "license": "LGPL-2.1",
-  "provenance": "Copied from upstream LanguageTool data (December 2026)",
+  "provenance": "Copied from upstream LanguageTool 6.8 data (December 2026)",
   "files": {
     "LICENSE-LanguageTool.txt": {
       "size": 26432,
@@ -24,8 +24,8 @@
       "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
     },
     "compounds.txt": {
-      "size": 8358,
-      "sha256": "55e89956a2e888f8770638ae5720b971a25d6c5aeda426826f9b76a17a07e8f0"
+      "size": 8543,
+      "sha256": "25918e9cd40a23a5db5746b885b454cdbfc88d55797eccaadbb577c194bbc939"
     },
     "confusion_pairs.txt": {
       "size": 27701,
@@ -108,8 +108,8 @@
       "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
     },
     "replace.txt": {
-      "size": 5800,
-      "sha256": "34d8c4321035d2fa4b45f0ece81dc7cea55f4dfe759f71c2de860c82aa4786a5"
+      "size": 6541,
+      "sha256": "cf0c742753478ff30ad03367f8ea01525acab39913b1752b37d06a6cd5179bb2"
     },
     "replace_custom.txt": {
       "size": 432,
