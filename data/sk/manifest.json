@@ -1,0 +1,87 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "sk",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1",
+  "provenance": "Copied from upstream LanguageTool data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "added.txt": {
+      "size": 261,
+      "sha256": "5c4751340383496db14c0ccc6de53a756d56c6cac244c185af6eb16ffcbd41fd"
+    },
+    "compounds.txt": {
+      "size": 41983,
+      "sha256": "723fb5fb6f46d04f34b7a24cdd8aef41bbe4e56c16741dce282cb36dd0c15693"
+    },
+    "grammar-typography.xml": {
+      "size": 16246,
+      "sha256": "f5e1ce9bbf64c61367bccd249b455e30e971d7f3b8ee4a3ebb1e7038a118355b"
+    },
+    "grammar.xml": {
+      "size": 133154,
+      "sha256": "9548d11b98a6dcd3de0ab234f181027a11a21500eacc4f05d751bb8810f30bbf"
+    },
+    "removed.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "segment.srx": {
+      "size": 234987,
+      "sha256": "93c166d02f9461d037e93d207429594396a0aaf24e249b161150646e5b60b5e6"
+    },
+    "slovak.dict": {
+      "size": 760313,
+      "sha256": "2ff95707dc062285cdbdcfa972a2e4aca32672282596fcc634e7e22a5eaf9826"
+    },
+    "slovak.info": {
+      "size": 99,
+      "sha256": "a133ce35d17b8b8d6d2bdb8e1c9106d96d5d904ba6b5bf43a498c9aaaf8b0d79"
+    },
+    "slovak_synth.dict": {
+      "size": 2590243,
+      "sha256": "dfaf010e1d7180c6f06fbeb036f12f93d5d4d3d97c35f95ffbe800496bc778ff"
+    },
+    "slovak_synth.info": {
+      "size": 99,
+      "sha256": "79ff8798315c78fb1e91301296d2cac8e5514413b866d5eb7c057415fca6dcec"
+    },
+    "slovak_tags.txt": {
+      "size": 9493,
+      "sha256": "a9ea88680782fcf23d9883d86464b4174940c1c85a2cb23bdd717d137d2eb92f"
+    },
+    "spelling_global.txt": {
+      "size": 474128,
+      "sha256": "cadc8c71f3d569260462d5877e36a93fe0a636b79d2d753e8170124c1224503b"
+    },
+    "hunspell/README_en.txt": {
+      "size": 532,
+      "sha256": "a19f196bebd49a9c377a95d514b06172c1cb398e9e12dd419744d285b5c9aa4a"
+    },
+    "hunspell/README_sk.txt": {
+      "size": 566,
+      "sha256": "9a127dce6ecf8e4c07e9eeb22314960c9700cab66e66778b784e0bca266670d4"
+    },
+    "hunspell/ignore.txt": {
+      "size": 59,
+      "sha256": "d4fe7524d95fbd54bc91078648d465967a1e83e2813cd73d291ecae4332a19ce"
+    },
+    "hunspell/sk_SK.dict": {
+      "size": 855216,
+      "sha256": "560f69a11793de43ab06f87f3e76dfc2626ffba52113386d9bfc1a15e084882b"
+    },
+    "hunspell/sk_SK.info": {
+      "size": 149,
+      "sha256": "d83cdc75c03c050416b7760d90ee377970a0ebd11c6fbea51791511b731bb061"
+    },
+    "hunspell/spelling.txt": {
+      "size": 139,
+      "sha256": "36c0c333040a7f9238f6be3e4d3280b01eb4b6b63c84abf97551eab7c737a263"
+    }
+  }
+}

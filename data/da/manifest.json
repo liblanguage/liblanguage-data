@@ -1,0 +1,71 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "da",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1",
+  "provenance": "Copied from upstream LanguageTool data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "added.txt": {
+      "size": 261,
+      "sha256": "5c4751340383496db14c0ccc6de53a756d56c6cac244c185af6eb16ffcbd41fd"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "danish.dict": {
+      "size": 597834,
+      "sha256": "91da2e7b2d83f6f2647e374a16fb6b39864c88a07cce9add21bbe58a23853079"
+    },
+    "danish.info": {
+      "size": 100,
+      "sha256": "247cde681035c92c1f9b650835e457264364ec8447183edd335d9d5f5c0965bd"
+    },
+    "disambiguation.xml": {
+      "size": 15290,
+      "sha256": "494c536270a6b3d584e436a4fca9631d8d24315b112b80fb80b8142f4159c919"
+    },
+    "grammar.xml": {
+      "size": 65888,
+      "sha256": "68486ea98f079653f2b7f5d5fc721b4cb62330e987c1bef0e48cec47cafeec87"
+    },
+    "removed.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "segment.srx": {
+      "size": 234987,
+      "sha256": "93c166d02f9461d037e93d207429594396a0aaf24e249b161150646e5b60b5e6"
+    },
+    "hunspell/README_da_DK.txt": {
+      "size": 783,
+      "sha256": "752f65f041edf573e8293603c713a811f074e69503a831725d356094d2272c53"
+    },
+    "hunspell/da_DK.aff": {
+      "size": 55779,
+      "sha256": "66616a6d9cdf4e9e9b6deaffdcabf4cbedd3beb8e101fed01749a1704921c331"
+    },
+    "hunspell/da_DK.dic": {
+      "size": 2915525,
+      "sha256": "3d3c9a0371e83133b6d455453c0c9b37c1c2cdd03c6000c8be08a39eb9ee78b2"
+    },
+    "hunspell/ignore.txt": {
+      "size": 73,
+      "sha256": "aae92f6d6418b94f15d77dbb155dd3eb9f4930f93b6f8b15e75009c2439a030d"
+    },
+    "hunspell/spelling.txt": {
+      "size": 139,
+      "sha256": "36c0c333040a7f9238f6be3e4d3280b01eb4b6b63c84abf97551eab7c737a263"
+    }
+  }
+}

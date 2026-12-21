@@ -1,0 +1,159 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "es",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1",
+  "provenance": "Copied from upstream LanguageTool data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "LICENSE-spanish-pos-dict.txt": {
+      "size": 26431,
+      "sha256": "dc383875d6293b102c3542813023d50fd5abe08986e9cbe74ca6cafd1138bf38"
+    },
+    "added.txt": {
+      "size": 242605,
+      "sha256": "683a17d2a9518e25675706190045198f0fbe5a07f00ab4f6f1b553254212006a"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "compounds.txt": {
+      "size": 8358,
+      "sha256": "55e89956a2e888f8770638ae5720b971a25d6c5aeda426826f9b76a17a07e8f0"
+    },
+    "confusion_pairs.txt": {
+      "size": 27701,
+      "sha256": "1fd1fe134e54961e7a6ed8272c5f99874440841298a0e33b66595705d236ef6a"
+    },
+    "disambiguation-global.xml": {
+      "size": 46111,
+      "sha256": "5d248730a31a8ea0aad0638702d3f6208b04e2d537b7d7bc4a775ddf95b22758"
+    },
+    "disambiguation.xml": {
+      "size": 339156,
+      "sha256": "d2caa2b8613c0d6b0274586595064361845b34b03971770c803e39838ae77602"
+    },
+    "english.dict": {
+      "size": 625361,
+      "sha256": "f2a0ea88cff225d1073321ad8ad795c9aa8eb08613f1d74a88895bfe9b992142"
+    },
+    "english.info": {
+      "size": 99,
+      "sha256": "41cbd7b6d67d7b4af8240d560974f992a58da7a9e3f31d1e1f7521cea6cc1589"
+    },
+    "english_added.txt": {
+      "size": 11519,
+      "sha256": "ac48758904839439ff46c2b893cd7c6e80237d6a5bf073f591ab6c175835a7a2"
+    },
+    "english_added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "english_removed.txt": {
+      "size": 903,
+      "sha256": "d34555d63c6a7c97cce1e48feef71e960acd2cf003d2863460c78a3d9da75b0c"
+    },
+    "english_removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "entities.ent": {
+      "size": 91285,
+      "sha256": "4cbfd5bc898ab3bab2e4e25b9313a9812a6b017a13c43d7450d0b37d2cbcc2db"
+    },
+    "es-ES.dict": {
+      "size": 2603354,
+      "sha256": "a3026f6457f2bf7bbf501f7d1c10a3a54bcdb10c8387da107532c934d75a39d3"
+    },
+    "es-ES.info": {
+      "size": 664,
+      "sha256": "10e0e91608037639f2fb6d1def77f481cd93a631cfaee4853dcfe14558f3ece5"
+    },
+    "es-ES_synth.dict": {
+      "size": 1895870,
+      "sha256": "25665f3ab9690f8c15e7c6efddf2973bd887545b79e43f08545554813a3c4c95"
+    },
+    "es-ES_synth.info": {
+      "size": 99,
+      "sha256": "c76f93f31b93ac5f11e569c23fe574d3d81649d3fe498c838dbeabbde6ceb651"
+    },
+    "es-ES_tags.txt": {
+      "size": 25101,
+      "sha256": "56d69729f576d88e2ea7aff7b50d853be978f615f8555f6d4bba7ab9abfb1ce5"
+    },
+    "grammar.xml": {
+      "size": 2138747,
+      "sha256": "84675ae011c41b691b4ab8c11b9ef8880f53864f7335a084fd469068aaf62ef6"
+    },
+    "hyphenated_words.txt": {
+      "size": 4832,
+      "sha256": "6088c25b42a82cc2cd325e43ea39999fac20da5af262cc951bad0661531317e1"
+    },
+    "multiwords.txt": {
+      "size": 414478,
+      "sha256": "52cee88c075bb2f23f70897ec48c0e86baf5360394d2e9a1b2ecf4aeac1dbc26"
+    },
+    "removed.txt": {
+      "size": 784,
+      "sha256": "366590275f6a2f58da431f4ce088d871b945648030fdc4a43cabcc1be5802fb9"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "replace.txt": {
+      "size": 5800,
+      "sha256": "34d8c4321035d2fa4b45f0ece81dc7cea55f4dfe759f71c2de860c82aa4786a5"
+    },
+    "replace_custom.txt": {
+      "size": 432,
+      "sha256": "5746fe9aedececf1874ec080035c043e490c3f8cff4aa175ed0dc5007e6b27b3"
+    },
+    "replace_verbs.txt": {
+      "size": 843,
+      "sha256": "1580320fb5a81889b32970a63f1075cc57cbac5ee4b8375379c5eb514fef80df"
+    },
+    "segment.srx": {
+      "size": 234987,
+      "sha256": "93c166d02f9461d037e93d207429594396a0aaf24e249b161150646e5b60b5e6"
+    },
+    "spelling_global.txt": {
+      "size": 474128,
+      "sha256": "cadc8c71f3d569260462d5877e36a93fe0a636b79d2d753e8170124c1224503b"
+    },
+    "style.xml": {
+      "size": 49905,
+      "sha256": "e45426d2d1070d89ca43b906a31052d11d45582f8cfd79b77abe848e24aa8abe"
+    },
+    "synonyms.txt": {
+      "size": 2629,
+      "sha256": "9d5201f80c303bde34ef956c5211c58163fce247db15f5d3dd8051cd12aeaba8"
+    },
+    "wikipedia.txt": {
+      "size": 8506,
+      "sha256": "a0a6ad102bf64d7723752f2c6a00c21848b0b5ba6f33e3649a71a007c324bec8"
+    },
+    "wrongWordInContext.txt": {
+      "size": 691,
+      "sha256": "0f0472a6364601e60825088ac73cb4959500a26ce5b3fdf0185f21d1d873a7a5"
+    },
+    "hunspell/ignore.txt": {
+      "size": 476,
+      "sha256": "d1721c849ce8bc7287bde94954d1cb3b67575b8ff16d07923ee1c4e2a886017a"
+    },
+    "hunspell/prohibit.txt": {
+      "size": 270,
+      "sha256": "08bcc37896c36d64e7e1b066a304c0749d01ce974a116cbb0599639738081563"
+    },
+    "hunspell/spelling.txt": {
+      "size": 71408,
+      "sha256": "b767c65a6f8ca830bb7bc1c7944695ff40c6d133e11f31e03e3f4ee09194bcd8"
+    }
+  }
+}

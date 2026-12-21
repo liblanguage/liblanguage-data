@@ -1,0 +1,10 @@
+# Raw data only: generated packs/bundles and caches stay out of this repo
+*.pack
+*.llpack
+*.o
+*.so
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*~

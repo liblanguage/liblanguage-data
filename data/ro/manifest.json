@@ -1,0 +1,103 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "ro",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1",
+  "provenance": "Copied from upstream LanguageTool data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "added.txt": {
+      "size": 1100,
+      "sha256": "37fc4aa6c6d15f969e7c340f641e6298c2451e574a3bac3cc6ba761edd6a8ebe"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "compounds.txt": {
+      "size": 1784,
+      "sha256": "32822c827f0b15aa0425f1cc4b3048c08c4f9cf7d785d0344e68e4aad58583d5"
+    },
+    "disambiguation.xml": {
+      "size": 2062,
+      "sha256": "8b4cbb27cbce75752e824c33324c626129f0fe1be15c49517a84f5c0dd22e8f3"
+    },
+    "grammar.xml": {
+      "size": 360937,
+      "sha256": "924650ae0517eb008bb25d8692afff355d9f5f374a0e77a323716ae6813cf145"
+    },
+    "removed.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "replace.txt": {
+      "size": 14967,
+      "sha256": "3a5bc5ee06ad9b47b3aed470b4621d1fdb6aa4c370f594b6e30a99c7dc5dbcb6"
+    },
+    "romanian.dict": {
+      "size": 703152,
+      "sha256": "eaccf5c9d68e8d40f8e794bc9a0d70cbde781b5622627ff47d7089d3091caa87"
+    },
+    "romanian.info": {
+      "size": 101,
+      "sha256": "e0bb94a1c6bd402c775b3e32f2295fa59a695a60a847a4e894e024cd04990488"
+    },
+    "romanian_synth.dict": {
+      "size": 552686,
+      "sha256": "8dfd3544cc98750971ffb68475326b1720d080a3f345eb7f4528d0d4f2c7fb56"
+    },
+    "romanian_synth.info": {
+      "size": 101,
+      "sha256": "e0bb94a1c6bd402c775b3e32f2295fa59a695a60a847a4e894e024cd04990488"
+    },
+    "romanian_tags.txt": {
+      "size": 4444,
+      "sha256": "1f3acd8941eb8e63edb4f0a2ad9e1e6bbfcac1f47fece4ca3078c03df2c79a65"
+    },
+    "segment.srx": {
+      "size": 234987,
+      "sha256": "93c166d02f9461d037e93d207429594396a0aaf24e249b161150646e5b60b5e6"
+    },
+    "spelling_global.txt": {
+      "size": 474128,
+      "sha256": "cadc8c71f3d569260462d5877e36a93fe0a636b79d2d753e8170124c1224503b"
+    },
+    "hunspell/COPYING.GPL": {
+      "size": 18325,
+      "sha256": "2233a3eecf299bc271f1a9f57f0b3198343ad4ab16571d70320133002c51496b"
+    },
+    "hunspell/COPYING.LGPL": {
+      "size": 26532,
+      "sha256": "5bbcbb737e60fe9deba08ecbd00920cfcc3403ba2e534c64fdeea49d6bb87509"
+    },
+    "hunspell/COPYING.MPL": {
+      "size": 25755,
+      "sha256": "53692a2ed6c6a2c6ec9b32dd0b820dfae91e0a1fcdf625ca9ed0bdf8705fcc4f"
+    },
+    "hunspell/ignore.txt": {
+      "size": 71,
+      "sha256": "6d6558d582ce6b72036dca38edea86d7dbaa644d908b1032ad6526d2592df7f5"
+    },
+    "hunspell/ro_RO.dict": {
+      "size": 613960,
+      "sha256": "fec646ff15495239563bdf5298556431966affb2e5d90e1b73911d6966e1dcfe"
+    },
+    "hunspell/ro_RO.info": {
+      "size": 99,
+      "sha256": "41cbd7b6d67d7b4af8240d560974f992a58da7a9e3f31d1e1f7521cea6cc1589"
+    },
+    "hunspell/spelling.txt": {
+      "size": 139,
+      "sha256": "36c0c333040a7f9238f6be3e4d3280b01eb4b6b63c84abf97551eab7c737a263"
+    }
+  }
+}

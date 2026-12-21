@@ -1,0 +1,87 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "it",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1",
+  "provenance": "Copied from upstream LanguageTool data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "added.txt": {
+      "size": 584,
+      "sha256": "0075ccec4cc1143f4d9604a96b2e84995fba612a97f9502bcd944f99cad766d2"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "disambiguation.xml": {
+      "size": 4042,
+      "sha256": "d6ec626f5e63909f7c812e7a63fd51dadfb22e27f83d507d38ea70f10216d5fc"
+    },
+    "grammar.xml": {
+      "size": 118775,
+      "sha256": "f0e40686189607098ff809aa8a3ecc6154951230ddfee71308813bd2e03b9b0f"
+    },
+    "italian.dict": {
+      "size": 456530,
+      "sha256": "3a0a11fb570051074e8e1fd0e15d1c34483fe0c3e557c95d0767ec567521b9f6"
+    },
+    "italian.info": {
+      "size": 105,
+      "sha256": "0697fcd8a36731fdf38989f62ab2f92926f765ea0293be8a471ee6487ecf206a"
+    },
+    "italian_synth.dict": {
+      "size": 260827,
+      "sha256": "76aef108ab20d27b99ee0e8ded0c013d96549d95bebde46d14f50b83ec3dc891"
+    },
+    "italian_synth.info": {
+      "size": 99,
+      "sha256": "7468845ef856bc2733ea282573a1790cebee804e7dad1fab72b6f80d5dd10e59"
+    },
+    "italian_tags.txt": {
+      "size": 11277,
+      "sha256": "26e3074201074f58ec664f2ed2f0119d6486067a8285dc7c03e96d2740cc53ca"
+    },
+    "removed.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "segment.srx": {
+      "size": 234987,
+      "sha256": "93c166d02f9461d037e93d207429594396a0aaf24e249b161150646e5b60b5e6"
+    },
+    "spelling_global.txt": {
+      "size": 474128,
+      "sha256": "cadc8c71f3d569260462d5877e36a93fe0a636b79d2d753e8170124c1224503b"
+    },
+    "hunspell/README_it_IT.txt": {
+      "size": 38653,
+      "sha256": "3c69e5815f81c7bf97cf7e3dce868205b0b0306282a271bde8cb1398dcb9e074"
+    },
+    "hunspell/ignore.txt": {
+      "size": 63,
+      "sha256": "6281665304ce03db91afbdde0490faac5c90903d8ac72ab43b5cd688f12d9cad"
+    },
+    "hunspell/it_IT.dict": {
+      "size": 452116,
+      "sha256": "a993e63efc486c59bec6d289e170db6291e77fa12a494bce8d718791a3cf5c90"
+    },
+    "hunspell/it_IT.info": {
+      "size": 105,
+      "sha256": "2316de4d810f754b3e0f6762973a3a7e0e1044ad0b5354006b7fd74136b8ffbb"
+    },
+    "hunspell/spelling.txt": {
+      "size": 2426,
+      "sha256": "e7419bf68df4d49a7c48ffdc02ab3dd130637d82e1c530f3ff882a55e7cd9ce4"
+    }
+  }
+}

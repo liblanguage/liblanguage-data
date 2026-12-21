@@ -1,0 +1,159 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "fr",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1 / CC-BY-SA-4.0 / MPL-2.0",
+  "provenance": "Copied from upstream LanguageTool 6.6 data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26706,
+      "sha256": "6cb151ab0b1fe9c2d4c367ff781755f4dec6a7129e2bb248b078d9eb0e12718b"
+    },
+    "README_lexique.txt": {
+      "size": 1137,
+      "sha256": "4c0cc7f6078cf77de852487d7f3bddd26ae50f2f088c5325cf55af94fac95f04"
+    },
+    "added.txt": {
+      "size": 13554,
+      "sha256": "39a32c755ccd6f4ee3127f839c02128f9b3b7a2d8a4092e05b3c69894c079065"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "compounds.txt": {
+      "size": 22328,
+      "sha256": "f7095d04e9e8a2ed077a9a33930f779a77ee6f7b003a6db3cf7953b52e79ec27"
+    },
+    "confusion_sets.txt": {
+      "size": 11545,
+      "sha256": "89843ed11e36eb9e95909fe4145c525880434e855e5a56bbd47ad0e00007b065"
+    },
+    "disambiguation-global.xml": {
+      "size": 45023,
+      "sha256": "ce4745e1706bc21276213f7b0068216c59550970b3fa4dfd217a022a20e75a98"
+    },
+    "disambiguation.xml": {
+      "size": 443255,
+      "sha256": "d65c0691d8daf44f164d15d6cea80a86a7ea37c6a143e6787787c7f5d6195013"
+    },
+    "english.dict": {
+      "size": 625361,
+      "sha256": "f2a0ea88cff225d1073321ad8ad795c9aa8eb08613f1d74a88895bfe9b992142"
+    },
+    "english.info": {
+      "size": 99,
+      "sha256": "41cbd7b6d67d7b4af8240d560974f992a58da7a9e3f31d1e1f7521cea6cc1589"
+    },
+    "english_added.txt": {
+      "size": 11519,
+      "sha256": "ac48758904839439ff46c2b893cd7c6e80237d6a5bf073f591ab6c175835a7a2"
+    },
+    "english_added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "english_removed.txt": {
+      "size": 903,
+      "sha256": "d34555d63c6a7c97cce1e48feef71e960acd2cf003d2863460c78a3d9da75b0c"
+    },
+    "english_removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "fr.sor": {
+      "size": 5345,
+      "sha256": "cdfc3e44a23f648958b981571c8ae0c7b4d174c58cd050f4cb90063406f2a048"
+    },
+    "french.dict": {
+      "size": 1137949,
+      "sha256": "ec8af90493eac0797e16755503dcaeeab1333204ca63896497a87c05baa3675a"
+    },
+    "french.info": {
+      "size": 1013,
+      "sha256": "4270fa91f3ec08b91f26ff7d4298fa5253df003b24a0a3a9e0aef2836c3ece7f"
+    },
+    "french_synth.dict": {
+      "size": 649325,
+      "sha256": "b841cd7f12bbeaf64778a9b5c19077419225b88ebf6c4d150657bae9eb444f38"
+    },
+    "french_synth.info": {
+      "size": 94,
+      "sha256": "05dc81620a99bda944e44205082a47f811660918f577eca5fe270a1feea5d816"
+    },
+    "french_tags.txt": {
+      "size": 3744,
+      "sha256": "44204d48d135e67086fb7ff879f346481b31585213e17d5d62faa1b6c2253058"
+    },
+    "grammar.xml": {
+      "size": 9056524,
+      "sha256": "6b17081d9ebfeb25ad034e666949e82c11f198aa5b8ba3e98eddc37aa650c7cf"
+    },
+    "hyphenated_words.txt": {
+      "size": 200016,
+      "sha256": "3624d33bc441483fe0ce2b8f2ac07f38d257c65474ae9a0fd3d0a3d317a5f3c3"
+    },
+    "multiwords.txt": {
+      "size": 109904,
+      "sha256": "aacbb989c6b4d061af1c151b62529304ef03eaa3183260c20baee3df4274a433"
+    },
+    "removed.txt": {
+      "size": 242,
+      "sha256": "d7fa0762b46de7747567b5f8691d91a6e9d202434b426b78e9a9549f243dc837"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "replace.txt": {
+      "size": 1098,
+      "sha256": "0aa0f938d87952d58882934a9e72f93b668cd0ff240c19f814f053a9c563e9c7"
+    },
+    "replace_custom.txt": {
+      "size": 432,
+      "sha256": "5746fe9aedececf1874ec080035c043e490c3f8cff4aa175ed0dc5007e6b27b3"
+    },
+    "segment.srx": {
+      "size": 209197,
+      "sha256": "1ed52da94a5ba2a0a9887aae4d53edf77d447f8da146d6776dffb09976eea4bb"
+    },
+    "spelling_global.txt": {
+      "size": 474128,
+      "sha256": "cadc8c71f3d569260462d5877e36a93fe0a636b79d2d753e8170124c1224503b"
+    },
+    "style.xml": {
+      "size": 1437680,
+      "sha256": "b9b26c87eddf6dfa1a273bcb642a4f74a1367c7d30e7ab380e3c50d8650fc565"
+    },
+    "synonyms.txt": {
+      "size": 12139,
+      "sha256": "384bf8e7a69a4e1bdc8509ebfda4372b9ab1a4bcb7df02893380aac2dfbfd4db"
+    },
+    "tagset.txt": {
+      "size": 3577,
+      "sha256": "9e7a694dbe0ea3357280fcbe44dbfc4d63b9abfc62c3de9f987000916ac0e45b"
+    },
+    "hunspell/README_fr.txt": {
+      "size": 3099,
+      "sha256": "4e5c0991ead7f84107e6b2ea8e7063a40dc58fb21561f86fbc7ab12c8371eed7"
+    },
+    "hunspell/ignore.txt": {
+      "size": 17915,
+      "sha256": "2502204c9b99266b83456a03f27bb99581b7119280ecf3b8d9705b18bdedb018"
+    },
+    "hunspell/prohibit.txt": {
+      "size": 180,
+      "sha256": "95aaf021f6584cbcdb5d38d209711f4e233e3bd176fff863e14cf61bcb5dabf2"
+    },
+    "hunspell/spelling.txt": {
+      "size": 454321,
+      "sha256": "5f3b8ab8cc2ae43f86bc5acb38a2a191af1854ad6a1b358c86d74cd37e7a4008"
+    },
+    "hunspell/spelling_custom.txt": {
+      "size": 104,
+      "sha256": "450257ba28a2cde9f4e05dd2a4b52c0027dd49cb7d906519311451d98818752e"
+    }
+  }
+}
