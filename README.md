@@ -20,11 +20,11 @@ upstream license notices) for each supported language:
 | Breton | `data/br/` | LanguageTool Breton + Apertium POS dictionary (GPL) and speller dictionary |
 | Portuguese | `data/pt/` | LanguageTool Portuguese (with `pt-PT`, `pt-BR`, `pt-AO`, `pt-MZ` extras) + `portuguese-pos-dict` + helper English tagger data |
 | German | `data/de/` | LanguageTool German (with `de-DE-AT` and `de-CH` extras) + `german-pos-dict` (CC BY-SA 4.0), jWordSplitter word lists, Hunspell dictionaries (GPL) + helper English tagger data |
+| Catalan | `data/ca/` | LanguageTool Catalan (with `ca-ES-valencia` extras) + `catalan-pos-dict` 3.3 (LGPL-2.1 / GPL-2.0) + helper English tagger data |
 
 The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
-`data-2026.12-lt68` (based on the previous `data-2026.12` snapshot plus the
-LanguageTool 6.8 rule/resource updates and post-6.8 upstream fixes already
-present for several languages).
+`data-2026.12.1-lt68`: the previous `data-2026.12-lt68` snapshot plus Asturian, Breton,
+Portuguese, German and Catalan.
 
 ## Usage
 
