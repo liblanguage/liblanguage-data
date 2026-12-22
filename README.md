@@ -19,6 +19,7 @@ upstream license notices) for each supported language:
 | Asturian | `data/ast/` | LanguageTool Asturian + `asturian-pos-dict` (GPL-3.0 dictionaries) |
 | Breton | `data/br/` | LanguageTool Breton + Apertium POS dictionary (GPL) and speller dictionary |
 | Portuguese | `data/pt/` | LanguageTool Portuguese (with `pt-PT`, `pt-BR`, `pt-AO`, `pt-MZ` extras) + `portuguese-pos-dict` + helper English tagger data |
+| German | `data/de/` | LanguageTool German (with `de-DE-AT` and `de-CH` extras) + `german-pos-dict` (CC BY-SA 4.0), jWordSplitter word lists, Hunspell dictionaries (GPL) + helper English tagger data |
 
 The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
 `data-2026.12-lt68` (based on the previous `data-2026.12` snapshot plus the
