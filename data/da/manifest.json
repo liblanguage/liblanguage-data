@@ -47,6 +47,10 @@
       "size": 234987,
       "sha256": "93c166d02f9461d037e93d207429594396a0aaf24e249b161150646e5b60b5e6"
     },
+    "spelling_global.txt": {
+      "size": 454892,
+      "sha256": "5d60620185f07c751eff8dfcee31ebc7071fbb945fdb0d4502594de21ca4a4df"
+    },
     "hunspell/README_da_DK.txt": {
       "size": 783,
       "sha256": "752f65f041edf573e8293603c713a811f074e69503a831725d356094d2272c53"

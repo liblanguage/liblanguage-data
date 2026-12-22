@@ -75,6 +75,10 @@
       "size": 3875,
       "sha256": "759f2504bbd8dd7b61ccd412deda0989073171f9394d1ec444c2753f57672a0f"
     },
+    "spelling_global.txt": {
+      "size": 454892,
+      "sha256": "5d60620185f07c751eff8dfcee31ebc7071fbb945fdb0d4502594de21ca4a4df"
+    },
     "wikipedia.txt": {
       "size": 45605,
       "sha256": "c9ada8f89b97a617e4db367130238f2f96322f2ae92fddbb5ecd1d8bc1d46e84"
