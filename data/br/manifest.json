@@ -1,0 +1,83 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "br",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1 (rules); GPL (part-of-speech dictionary), see README.txt",
+  "provenance": "Copied from upstream LanguageTool v6.8 data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "README.txt": {
+      "size": 754,
+      "sha256": "7e1fc7dac81ea54cdc74b88f59f395c39c4e5b07cb8c97db5cee8dab63735a4e"
+    },
+    "added.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "breton.dict": {
+      "size": 3133920,
+      "sha256": "eb5ef06be9f3967b3ca068f8347cd0880548082c78776fe5d526705291bbd952"
+    },
+    "breton.info": {
+      "size": 100,
+      "sha256": "000391816ca437c7f3bd5e1005f9b8e49a847c7bb390061a5758cf9fccded5ea"
+    },
+    "disambiguation.xml": {
+      "size": 19645,
+      "sha256": "8e5e54ac1348562d8650059c10630b04573b654a8409fa4289287f9c1c077dd5"
+    },
+    "grammar.xml": {
+      "size": 428420,
+      "sha256": "5c9fe81386606be33cfe1e8eba769859e659fc1f791ef43cf589000c531bed75"
+    },
+    "removed.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "segment.srx": {
+      "size": 213633,
+      "sha256": "746cd57ee0be4a962875d4d3855f29cb1c3ab5daca5641de25d599ea055d64da"
+    },
+    "spelling_global.txt": {
+      "size": 454892,
+      "sha256": "5d60620185f07c751eff8dfcee31ebc7071fbb945fdb0d4502594de21ca4a4df"
+    },
+    "topo.txt": {
+      "size": 38018,
+      "sha256": "dcb617997c0d5b8b7eddd6ad1cc504838c64e13b44916b64c3b0e318d7005dc4"
+    },
+    "hunspell/README.txt": {
+      "size": 122,
+      "sha256": "913e1137a37f58ceaf720cbc01757f76a6773fb8a42370d613ba65a0f9b0c591"
+    },
+    "hunspell/br_FR.dict": {
+      "size": 328125,
+      "sha256": "11ce00eecc5ada79e4b83518c81185614a54e04d1b74b01f38845117003d1c28"
+    },
+    "hunspell/br_FR.info": {
+      "size": 134,
+      "sha256": "8fc2179c859d721ba977a7185d064396eba044218670548f4c46e35c35c06a89"
+    },
+    "hunspell/ignore.txt": {
+      "size": 65,
+      "sha256": "7a6d1163ffad73dbd9a28601941dc304cf0f84e212347c1d73df4a42d4ab1388"
+    },
+    "hunspell/spelling.txt": {
+      "size": 147,
+      "sha256": "bc0979ae3e10aea352f1bc10a79481a84338e23936eb73bafaaddade3462723a"
+    }
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "pt",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1",
+  "provenance": "Copied from upstream LanguageTool v6.8 data and portuguese-pos-dict 1.2.0 (December 2026)",
+  "files": {
+    "AOreplace.txt": {
+      "size": 201342,
+      "sha256": "c06d302afef6addccfec8b5676f1ad91dfeecbbc3309ef33790f2570c7ad8b3e"
+    },
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "abbreviations.txt": {
+      "size": 13170,
+      "sha256": "3a01001ea20dd81ce2bacd188872f432cc05f49e9a909be63baf69644f5c992a"
+    },
+    "added.txt": {
+      "size": 8472,
+      "sha256": "0a3915ba448a44cf05200dd5d7756eba79d779ea7f3f3b6331ecd05f04670537"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "barbarisms.txt": {
+      "size": 19103,
+      "sha256": "657d7bffb08fb34c165eaa0ca80c57df8cad42818e70cd002dccfda0f2bf1b93"
+    },
+    "cliches.txt": {
+      "size": 13003,
+      "sha256": "e7ac21d5ad0b1288e51650ed0118336e58d8f8b20ebb7da07c45825d8aa8ccc9"
+    },
+    "coherency.txt": {
+      "size": 42268,
+      "sha256": "e4cb3dbd79a74de71d24c388aa90f9139dfdd61d19107b5a3009b467b2aadfa2"
+    },
+    "compound_colours.txt": {
+      "size": 8122,
+      "sha256": "09b6c8e061b6927d07de13059453637489110e6aad7711d686d05d9b86058c12"
+    },
+    "confusion_pairs.txt": {
+      "size": 56445,
+      "sha256": "bd4b688e8eac082a26a79568622cd5b6abeae25045e91c345e34b82651dde563"
+    },
+    "diacritics.txt": {
+      "size": 17157,
+      "sha256": "13d71622fa0b2ab463ed2b94cde24b53daec1060b51959f0e4b6cac00513f6cb"
+    },
+    "dialect_alternations.txt": {
+      "size": 194010,
+      "sha256": "4a89de31a2fc1b3f0f0f53af432d6a410aa601fde0f7dd3113f9489fc7714449"
+    },
+    "disambiguation-global.xml": {
+      "size": 45073,
+      "sha256": "95be46356c392de7bcefcf87cc169e331507d2895a080ee009ea6388988cda03"
+    },
+    "disambiguation.xml": {
+      "size": 286536,
+      "sha256": "e0b9cec61a833a1e5f6788765a3969f3d1189333f919c940a5212e9d8dfab126"
+    },
+    "do_not_suggest.txt": {
+      "size": 4309,
+      "sha256": "136fca33b4be811c41528e1a04f5efeebf2b32a468e6e54d0a38e475d4931284"
+    },
+    "english.dict": {
+      "size": 625361,
+      "sha256": "f2a0ea88cff225d1073321ad8ad795c9aa8eb08613f1d74a88895bfe9b992142"
+    },
+    "english.info": {
+      "size": 99,
+      "sha256": "41cbd7b6d67d7b4af8240d560974f992a58da7a9e3f31d1e1f7521cea6cc1589"
+    },
+    "english_added.txt": {
+      "size": 11519,
+      "sha256": "ac48758904839439ff46c2b893cd7c6e80237d6a5bf073f591ab6c175835a7a2"
+    },
+    "english_added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "english_contractions.txt": {
+      "size": 2927,
+      "sha256": "8244e543b9743c5e53b830c3e788a7b50098960c73011c0252ee1cda79daebe0"
+    },
+    "english_removed.txt": {
+      "size": 903,
+      "sha256": "d34555d63c6a7c97cce1e48feef71e960acd2cf003d2863460c78a3d9da75b0c"
+    },
+    "english_removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "grammar.xml": {
+      "size": 2816318,
+      "sha256": "0248b28e64783e7d65ef99529cd606a21815e762e5191b8462f36781716c65d4"
+    },
+    "hyphenated_words.txt": {
+      "size": 166442,
+      "sha256": "9145906dcd6be55f45867112b2d8bb7269b1aa31fca78b8ca3ada0c490ec2d53"
+    },
+    "ignore.txt": {
+      "size": 122512,
+      "sha256": "b4f7d224f17f303f6e029ccab15eb20ea83cd8a9b05d1384e3b671944a16c6be"
+    },
+    "multiwords.txt": {
+      "size": 314014,
+      "sha256": "fc2aea1135c176eecc295086ef9f7143a9cdf75a2400875fd0e8f13cd0d40446"
+    },
+    "portuguese.dict": {
+      "size": 1223161,
+      "sha256": "3042e59f434be68d1544456015bac68f8e77fdbfd2fdce0a56d07c9a23e6f119"
+    },
+    "portuguese.info": {
+      "size": 99,
+      "sha256": "7468845ef856bc2733ea282573a1790cebee804e7dad1fab72b6f80d5dd10e59"
+    },
+    "portuguese_synth.dict": {
+      "size": 948068,
+      "sha256": "9271cf26f90afbcbd004aed04162d5d97bf36d6bb8ae95361f95d52c526a4629"
+    },
+    "portuguese_synth.info": {
+      "size": 99,
+      "sha256": "7468845ef856bc2733ea282573a1790cebee804e7dad1fab72b6f80d5dd10e59"
+    },
+    "portuguese_tags.txt": {
+      "size": 23238,
+      "sha256": "68262192e64d1ffa35b39febd6ef0ed02cadcacf1a578ca417f73d1b96b32060"
+    },
+    "post-reform-compounds.txt": {
+      "size": 691738,
+      "sha256": "f818a9924e79df7c4f78c86f52a5fc574a7afb18de4d7a80da3c54d1e0d7f844"
+    },
+    "pre-reform-compounds.txt": {
+      "size": 63746,
+      "sha256": "714f7e16c84c09e4f998e0559f2c78cb9fdfe7b98becec99a568e99d8ddda34e"
+    },
+    "prohibit.txt": {
+      "size": 354,
+      "sha256": "fe71070ce6643304c914ae7083264666378a31508a5de0629dcf3a623fad6727"
+    },
+    "pt.sor": {
+      "size": 5105,
+      "sha256": "8ecce22b31c2abdfd0621b1e54b15c1dba39324155c310ef80fc2d70e0f2538f"
+    },
+    "redundancies.txt": {
+      "size": 17958,
+      "sha256": "f9476c72fb9441582093b41fa137e29667bab43d515ca963d10887e718d599a6"
+    },
+    "removed.txt": {
+      "size": 5839,
+      "sha256": "d4aacd3c334a6c4562f59540bf3f546a34b2406412913ff8715c91e37baec892"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "replace.txt": {
+      "size": 103,
+      "sha256": "b0d15267015ba8a1fcbef629b694fbc95ed26059a31971698b5bfb1a0b13e002"
+    },
+    "replace_orthography.txt": {
+      "size": 807,
+      "sha256": "e370cdbae9e6ecb1ddad9c244cc6fb8617d6081d306c41356336544714090818"
+    },
+    "segment.srx": {
+      "size": 213633,
+      "sha256": "746cd57ee0be4a962875d4d3855f29cb1c3ab5daca5641de25d599ea055d64da"
+    },
+    "spelling.txt": {
+      "size": 6328,
+      "sha256": "90bb1adcb20830476675f13d6b5199efd5522dc64912e64bb0c41081a8743f8f"
+    },
+    "spelling_global.txt": {
+      "size": 454892,
+      "sha256": "5d60620185f07c751eff8dfcee31ebc7071fbb945fdb0d4502594de21ca4a4df"
+    },
+    "style.xml": {
+      "size": 1215014,
+      "sha256": "3bdceade65fcceb73f70404d87af605807e65a0b8c8ec8e57e327ae47b4f2a6d"
+    },
+    "tagset.txt": {
+      "size": 4344,
+      "sha256": "230c9e84083727ae5d2f682b0c9d622334b1e7789f810f0571d9b4795b90f4b6"
+    },
+    "verbos_sem_acento_adj_com_acento.txt": {
+      "size": 9261,
+      "sha256": "1ffb6e636725fe09202d4ff57005b1d7d14bcbfb4a7473650d2385e09c269161"
+    },
+    "verbos_sem_acento_nomes_com_acento.txt": {
+      "size": 17910,
+      "sha256": "17222a40159f8ae7d9d56734e79999f93a282b99aad78f498fe184a0697d3137"
+    },
+    "wikipedia.txt": {
+      "size": 758,
+      "sha256": "f7261eb6268a2529457b9f5c8bc2377640c6bec58ec0dc275192a3a915cfe622"
+    },
+    "wordiness.txt": {
+      "size": 34638,
+      "sha256": "f9ed82444ffc64b54da600451f3b0a24ecb2fe41e8dbf58ba922858e08bed086"
+    },
+    "wrongWordInContext.txt": {
+      "size": 10359,
+      "sha256": "f16cab6d56ab370b4cd0a60c156c03c3abc03ec4d0cdd789ab4826e72c447d7d"
+    },
+    "brazilian_municipalities/AC.tsv": {
+      "size": 285,
+      "sha256": "f6f86a5e0e65d45f2de284f44588259529f8f2fd84bfc95a8989c8908f30653e"
+    },
+    "brazilian_municipalities/AL.tsv": {
+      "size": 1375,
+      "sha256": "9ed0a6d115b4209c055eec22487808de2f69a7839f742a8c25470e0c62ffc75a"
+    },
+    "brazilian_municipalities/AM.tsv": {
+      "size": 704,
+      "sha256": "e26507883a4644dce4e92e16fef2bbf068260547a6da2e9e5197fbd17cf3c919"
+    },
+    "brazilian_municipalities/AP.tsv": {
+      "size": 192,
+      "sha256": "b992204dccfddbe460931853724df5c80dfbe681f63a4784174ee0441430b9a0"
+    },
+    "brazilian_municipalities/BA.tsv": {
+      "size": 4965,
+      "sha256": "1e14d2e3f4f2873bc3faf99f980b7b69a4ac1b0393ca9c09a1ba630043992f8d"
+    },
+    "brazilian_municipalities/CE.tsv": {
+      "size": 1901,
+      "sha256": "6bc31f9ff4035c0bb7e338a7d1d4048e4733a581ac1566f8a0e455956b716b1e"
+    },
+    "brazilian_municipalities/DF.tsv": {
+      "size": 391,
+      "sha256": "286b6b40233da96a685b9632e3027733759901922b133c0667bc3d0f2deeaaed"
+    },
+    "brazilian_municipalities/ES.tsv": {
+      "size": 1042,
+      "sha256": "6336693ee0ab3d85502a24bebdd0b7b1e5c676c769cc5f2612f133b653114b0a"
+    },
+    "brazilian_municipalities/GO.tsv": {
+      "size": 3316,
+      "sha256": "15d35ef4b48216b5d921d17ae7ab51ae6ed0efd0c54f9f9ac8f61ad7de8b93aa"
+    },
+    "brazilian_municipalities/MA.tsv": {
+      "size": 3350,
+      "sha256": "65ee98cdec0b5a227617a31998eb4b20448cbe3ed0b25a3b78ff8f75cd1330c0"
+    },
+    "brazilian_municipalities/MG.tsv": {
+      "size": 11469,
+      "sha256": "ac2228fbea984df810673a4203f6d580e5eea1cddb9eee899ae9d09feca0de4f"
+    },
+    "brazilian_municipalities/MS.tsv": {
+      "size": 941,
+      "sha256": "f59567a4bd35f106f2b848639972ac2b359877a07903cd736be4f13a4706afdc"
+    },
+    "brazilian_municipalities/MT.tsv": {
+      "size": 2049,
+      "sha256": "a2ec88e1c660bfd00fadd8d62dff13b29049fbcec12bea129e210080939f98d3"
+    },
+    "brazilian_municipalities/PA.tsv": {
+      "size": 1922,
+      "sha256": "87e7e658293f0a6912ce464479c1a059716b517286f11aaf85e1771e36607211"
+    },
+    "brazilian_municipalities/PB.tsv": {
+      "size": 2795,
+      "sha256": "1240c47ed874dab96987e40c2684b0f77ea8be316be645c502b58b7a83859647"
+    },
+    "brazilian_municipalities/PE.tsv": {
+      "size": 2114,
+      "sha256": "be10d3d2b11cb1e0a1d56d97260822f1685c279d6f637299b876693eb182142a"
+    },
+    "brazilian_municipalities/PI.tsv": {
+      "size": 3654,
+      "sha256": "c2d924fd3af666d3c8d6749f6159a5b4b8723872c8e8142d82716a73108f8f12"
+    },
+    "brazilian_municipalities/PR.tsv": {
+      "size": 5379,
+      "sha256": "c604d41960146dd53c2c644fdf848eaa392a4a5c65a554e5a085449fb3acd4a6"
+    },
+    "brazilian_municipalities/RJ.tsv": {
+      "size": 1216,
+      "sha256": "2d83f45f073ad404b5c8d438726cbbbaf3bb222a47deda6acb56766803cf0fb9"
+    },
+    "brazilian_municipalities/RN.tsv": {
+      "size": 2194,
+      "sha256": "7bbb751735b9928726a95df5bb981eacf0d7b4049838a28e3d7122e70a3314cd"
+    },
+    "brazilian_municipalities/RO.tsv": {
+      "size": 802,
+      "sha256": "b456e8df04066ff3b80643aa07849730a4f2170a42ae4b81ae0a11625d229616"
+    },
+    "brazilian_municipalities/RR.tsv": {
+      "size": 154,
+      "sha256": "b100b3c1d5b74874436147f1b5ea1cad634f23152c4562b708cf581645565bd9"
+    },
+    "brazilian_municipalities/RS.tsv": {
+      "size": 6653,
+      "sha256": "6d992fd534d961979ccd6126d68bd21a0c1a57275a7610130b97d00f55878c8e"
+    },
+    "brazilian_municipalities/SC.tsv": {
+      "size": 3637,
+      "sha256": "e843ec17d6f8c777161fe678dffaa30340c76d8eb86ec0199307e40e2594077c"
+    },
+    "brazilian_municipalities/SE.tsv": {
+      "size": 1028,
+      "sha256": "e141840f6b8317d893509a9a1a6a964c7c0fa9252dceeb4b3ea225b51ada0dac"
+    },
+    "brazilian_municipalities/SP.tsv": {
+      "size": 7801,
+      "sha256": "06bb5c9897c8798e5574de6a511ae4f2a4d8dd6373196abe62f79c939023662a"
+    },
+    "brazilian_municipalities/TO.tsv": {
+      "size": 2137,
+      "sha256": "6c9e623b8cbbb04dd0178e6ab4fd32ad3b6f9245fe126826d0b1731c6af63e89"
+    },
+    "entities/abbrev.ent": {
+      "size": 8034,
+      "sha256": "4232b48383404972cb159310ccd2f08883a30a62533800b0c0a402fd4d003122"
+    },
+    "entities/chars.ent": {
+      "size": 3508,
+      "sha256": "28a029c0d2b51e430a459e16239dc53bf80ee66eb7b9cb177c5fb027d9e54133"
+    },
+    "entities/datetime.ent": {
+      "size": 2951,
+      "sha256": "1c7848d7d430e5d7c260ee2686ff90c7facb0b18ed91d27bac07bf108f376eb0"
+    },
+    "entities/english.ent": {
+      "size": 19659,
+      "sha256": "4b6bc0b790726c61f9972d563c294bb866f67b3cec9e5888810b7969fa0f9e10"
+    },
+    "entities/hyphenised.ent": {
+      "size": 37159,
+      "sha256": "23fb57f8368e4e8ee3c2db1be1a259a0eb3ea6bef9b7ca2a0bd5e844867f24e4"
+    },
+    "entities/languages.ent": {
+      "size": 11674,
+      "sha256": "c2541720651b1550a77d2c7fa77f496a84f5afd2d59ce26264b8500a854b29bd"
+    },
+    "entities/messages.ent": {
+      "size": 2075,
+      "sha256": "670808bbc4615da1d6364e6e393c26bb7a3d06509c167950b5d501187de47277"
+    },
+    "entities/misc.ent": {
+      "size": 36189,
+      "sha256": "3ac8a5d09e3818b1b7fea23e5df808d06eb539321380f496682448a8eb1f6ee5"
+    },
+    "entities/paronyms.ent": {
+      "size": 38431,
+      "sha256": "4d0e6653314fc5737f6b2046aea039cad13584ecbda3876fde07b3927be2a7c0"
+    },
+    "entities/postal.ent": {
+      "size": 33557,
+      "sha256": "6ae176b61796b84da808e9cf57eb8c6375a2f0acf4dacd86db385c15aa3c40df"
+    },
+    "entities/verbs.ent": {
+      "size": 3944,
+      "sha256": "d3132453dca7de9d2cc9efdea7d010bfa7a50ed6be6786d21b4ab1e55165f5b4"
+    },
+    "pt-AO/grammar.xml": {
+      "size": 12801,
+      "sha256": "99583ddacbdd614286f91dac75c3980009f27116d409234e90775ded97a9c4c3"
+    },
+    "pt-BR/archaisms.txt": {
+      "size": 24,
+      "sha256": "7f6e5372b3a29de7a8ecdfc2b25fc0f7e958fc07958d5d2e50cf570233e4b3e0"
+    },
+    "pt-BR/barbarisms.txt": {
+      "size": 4520,
+      "sha256": "5ec539852e39f9c7789b31abf8e21ae7301a2e93874a46850c64952ab15729b7"
+    },
+    "pt-BR/cliches.txt": {
+      "size": 178,
+      "sha256": "2202b3fd1a0168c7b4e95399bf58b7b44e91cc3ed7612638fc7d1f9e8f7f9eae"
+    },
+    "pt-BR/confusion_pairs.txt": {
+      "size": 1594,
+      "sha256": "2524109e45cfbd9962ee81425b172cd01385cb21f45eb5020398dc5a0108d625"
+    },
+    "pt-BR/grammar.xml": {
+      "size": 92309,
+      "sha256": "a723155f6a68a730a4087466c599f67a1151547ec9c82897155563bacc56df96"
+    },
+    "pt-BR/redundancies.txt": {
+      "size": 450,
+      "sha256": "4e3e0aeac55caaa196c9fc98d13f8970306ef744844e2c0fb93833c671edf06b"
+    },
+    "pt-BR/replace.txt": {
+      "size": 7037,
+      "sha256": "0ff0e3def709544f7f532e4a35d5bef9e70ed7aefb7a1189972ab0fbde604c88"
+    },
+    "pt-BR/style.xml": {
+      "size": 47724,
+      "sha256": "53b8dd95dbf1d2512bdca0c4b45f36bc22ba9ca3d2ec65db5e4499fd79b88990"
+    },
+    "pt-BR/wikipedia.txt": {
+      "size": 69,
+      "sha256": "b62324d432659596c34d2970ada1b72b4cef19e48f7f479655e05bd2d00fbaab"
+    },
+    "pt-BR/wordiness.txt": {
+      "size": 150,
+      "sha256": "56c1e14b49b00256f2153d897c7f1439d2d09cb35f73891e6496ee2e09ffe1db"
+    },
+    "pt-MZ/grammar.xml": {
+      "size": 12614,
+      "sha256": "d7bf59c28d60633e3804c7b42c65cd1f85cdd80e4f5c5f29a1a5f48ecd0b7317"
+    },
+    "pt-PT/archaisms.txt": {
+      "size": 58,
+      "sha256": "0b4922afd3fda9b936a282d16d0c0579deace4731827e825e11b68d73e88bec7"
+    },
+    "pt-PT/barbarisms.txt": {
+      "size": 13124,
+      "sha256": "6c473cebbef1249c541798d2c7cfa0385cc273f2b3a614037ffc48d0e28fe80e"
+    },
+    "pt-PT/cliches.txt": {
+      "size": 172,
+      "sha256": "35454b0dfdc59e6529f8b1a06dc79533b4052a9f712ecabcea6e3edc3abdb1a7"
+    },
+    "pt-PT/confusion_pairs.txt": {
+      "size": 1594,
+      "sha256": "0fa9229284d5e48d1a54cd93666a41bac1eb435e1122e3478569cdda23de0ac9"
+    },
+    "pt-PT/grammar.xml": {
+      "size": 272468,
+      "sha256": "c31c90469236880e870f4ceb68a835c57c8d887fe30af8d06f27b3ec06a22a9b"
+    },
+    "pt-PT/redundancies.txt": {
+      "size": 516,
+      "sha256": "819c119abc015386497635b36d69a09b76ad201ff5119835cb25fc5bdd8d91a6"
+    },
+    "pt-PT/replace.txt": {
+      "size": 8811,
+      "sha256": "7b9a11e70e346e6fa871dd64815d4cdc9e56f24b7c2a2613a909cf3b10236d9f"
+    },
+    "pt-PT/style.xml": {
+      "size": 313766,
+      "sha256": "79ee5352cb9ae2d7f3779ff3728d78da4057e875d44d5394766ae6f5f0b70624"
+    },
+    "pt-PT/wikipedia.txt": {
+      "size": 70,
+      "sha256": "32b4217aaf68c8cd5df526ccab4372042362e5a671eb8de19cdb241523372145"
+    },
+    "pt-PT/wordiness.txt": {
+      "size": 359,
+      "sha256": "f78dd18f888f3c22fe8015c8a8d0085e908038c630d13b9a417f9bcbcc58d8fb"
+    },
+    "spelling/pt-BR.dict": {
+      "size": 2293645,
+      "sha256": "0c0f4d2502753ad3e7d00d1749715a89a72c70cf78a10327f3157289b455eeb3"
+    },
+    "spelling/pt-BR.info": {
+      "size": 1401,
+      "sha256": "c91d1a688207b297f8426ced18f96b869de76b732418f530bd4aff7c08895918"
+    },
+    "spelling/pt-PT-45.dict": {
+      "size": 702614,
+      "sha256": "8badf728ad0d8b4e6c2feeadc2191372023e2c2113877d9ce1485d05d69e0006"
+    },
+    "spelling/pt-PT-45.info": {
+      "size": 1042,
+      "sha256": "d743044e9d5a1c251821ebeb2c8788e3b238747932b1de01f0d26f94aaac6d75"
+    },
+    "spelling/pt-PT-90.dict": {
+      "size": 700866,
+      "sha256": "767c003ea80ddc10711bee446e36c7746e3856a9f8362e72ac8883485bc9d61e"
+    },
+    "spelling/pt-PT-90.info": {
+      "size": 1042,
+      "sha256": "c726ba3964579b88da7295adc8f77f007d05343d96bb15f682ea1f3e5f7f1757"
+    }
+  }
+}

@@ -16,6 +16,9 @@ upstream license notices) for each supported language:
 | Romanian | `data/ro/` | LanguageTool Romanian + FSA dictionaries |
 | English | `data/en/` | LanguageTool English + OpenNLP models + variant extras |
 | French | `data/fr/` | LanguageTool French + dictionaries/speller data |
+| Asturian | `data/ast/` | LanguageTool Asturian + `asturian-pos-dict` (GPL-3.0 dictionaries) |
+| Breton | `data/br/` | LanguageTool Breton + Apertium POS dictionary (GPL) and speller dictionary |
+| Portuguese | `data/pt/` | LanguageTool Portuguese (with `pt-PT`, `pt-BR`, `pt-AO`, `pt-MZ` extras) + `portuguese-pos-dict` + helper English tagger data |
 
 The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
 `data-2026.12-lt68` (based on the previous `data-2026.12` snapshot plus the

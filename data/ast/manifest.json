@@ -1,0 +1,79 @@
+{
+  "format": "liblanguage-data-manifest",
+  "format_version": 1,
+  "generated_by": "scripts/lt_data.py",
+  "language": "ast",
+  "source": "LanguageTool",
+  "license": "LGPL-2.1 (rules); GPL (part-of-speech dictionary), see README.txt",
+  "provenance": "Copied from upstream LanguageTool v6.8 data (December 2026)",
+  "files": {
+    "LICENSE-LanguageTool.txt": {
+      "size": 26432,
+      "sha256": "95a62130965bddc821631fcec03abe97246f9130f11a8be6f47579f8bc016fc8"
+    },
+    "README.txt": {
+      "size": 184,
+      "sha256": "94008f3b0cef09fbde32925017b52d67958d53a6b03d5871c1df3e333277e8d7"
+    },
+    "added.txt": {
+      "size": 261,
+      "sha256": "5c4751340383496db14c0ccc6de53a756d56c6cac244c185af6eb16ffcbd41fd"
+    },
+    "added_custom.txt": {
+      "size": 260,
+      "sha256": "30c7602fe9a69730e194dbe5f5b332fba6adf00f49af85d8c5358055c17d339b"
+    },
+    "asturian.dict": {
+      "size": 269710,
+      "sha256": "943c672b9cbcb444354004ba981c2ea3fed20445dd1fe87c1266a4dcb107bb92"
+    },
+    "asturian.info": {
+      "size": 101,
+      "sha256": "ba17868a63587eddca7d76bab724f9f88c3f3753985e22a033cc1dfd9dc52f6f"
+    },
+    "grammar.xml": {
+      "size": 49582,
+      "sha256": "46bc419cd79ba90f6e5a18324eed4185d69040d8fae2931c20a1a438741e0512"
+    },
+    "removed.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "removed_custom.txt": {
+      "size": 223,
+      "sha256": "b840a31465a40eaf6401e4262db9d9980cd81246e7ef23357cbc54bb6e8da31c"
+    },
+    "segment.srx": {
+      "size": 213633,
+      "sha256": "746cd57ee0be4a962875d4d3855f29cb1c3ab5daca5641de25d599ea055d64da"
+    },
+    "spelling_global.txt": {
+      "size": 454892,
+      "sha256": "5d60620185f07c751eff8dfcee31ebc7071fbb945fdb0d4502594de21ca4a4df"
+    },
+    "hunspell/LICENCES-ast.txt": {
+      "size": 264,
+      "sha256": "7bc2de0902fbfd3965b3c26c5154ffdc80f733c20e8290988b176f3f7e2b299b"
+    },
+    "hunspell/LICENSES-en.txt": {
+      "size": 235,
+      "sha256": "b4bb22d3cb3ed83e2f3f635c2ba7237b03f21bb7bd150f98b09a78f0404071d6"
+    },
+    "hunspell/ast_ES.dict": {
+      "size": 746168,
+      "sha256": "6753c049b8202078125b13bef7d25b3063243c520130b7e2e1294a451593a65b"
+    },
+    "hunspell/ast_ES.info": {
+      "size": 652,
+      "sha256": "edc79d361bd65b553a0f250e98250063363f7b235c1a59d42bab64b0ffde8240"
+    },
+    "hunspell/ignore.txt": {
+      "size": 59,
+      "sha256": "d4fe7524d95fbd54bc91078648d465967a1e83e2813cd73d291ecae4332a19ce"
+    },
+    "hunspell/spelling.txt": {
+      "size": 139,
+      "sha256": "36c0c333040a7f9238f6be3e4d3280b01eb4b6b63c84abf97551eab7c737a263"
+    }
+  }
+}
