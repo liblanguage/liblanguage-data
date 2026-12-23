@@ -855,9 +855,15 @@
                     <token regexp="yes">sobre|de|en|y|e|o|ni|increíble|impresionante|asombroso|sorprendente|curioso|interesante|:</token>
                     <token>cómo</token>
                 </antipattern>
+                <antipattern>
+                    <token>cómo</token>
+                    <token postag="NC.*" postag_regexp="yes" regexp="yes" case_sensitive="yes">\p{Ll}.*</token>
+                    <token min="0" max="3" postag="AQ.*|NC.*|NP.*|SP.*|D.*" postag_regexp="yes"/>
+                    <token postag="V.[ISN].*" postag_regexp="yes"/>
+                </antipattern>
                 <pattern>
                     <marker><token>cómo</token></marker>
-                    <token postag="NC.*" postag_regexp="yes"/>
+                    <token postag="NC.*" postag_regexp="yes"><exception postag="V.N.*" postag_regexp="yes"/></token>
                 </pattern>
                 <message>Delante de un sustantivo, con el sentido de «en calidad de» o «igual que», «como» va sin tilde.</message>
                 <suggestion>como</suggestion>
@@ -872,6 +878,9 @@
                 <example>Explica cómo niños y adultos aprenden idiomas.</example>
                 <example>¿Cómo personas tan distintas se llevan bien?</example>
                 <example>Un libro sobre cómo niños y adultos aprenden idiomas.</example>
+                <example>Me resulta imposible ver cómo zonas de Oriente Próximo sufren.</example>
+                <example>Es un misterio cómo diablos funciona el país.</example>
+                <example>Cómo saber si los militares retiran sus tropas.</example>
             </rule>
         </rulegroup>
         <rule id="SI_CONDICIONAL" name="si + condicional (si tendría)">
