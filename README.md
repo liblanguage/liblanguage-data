@@ -24,8 +24,8 @@ extension rules described below:
 | Catalan | `data/ca/` | LanguageTool Catalan (with `ca-ES-valencia` extras) + `catalan-pos-dict` 3.3 (LGPL-2.1 / GPL-2.0) + helper English tagger data |
 
 The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
-`data-2026.12.3-lt68`: the previous `data-2026.12.2-lt68` snapshot plus corpus-driven
-fixes to the Spanish extension rules.
+`data-2026.12.4-lt68`: the previous `data-2026.12.3-lt68` snapshot plus a second
+corpus pass over the Spanish extension rules.
 
 In addition to upstream LanguageTool resources, Spanish ships a published
 liblanguage extension file, `data/es/grammar-extension.xml` (78 rules), loaded
