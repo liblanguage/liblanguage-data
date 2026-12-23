@@ -2,9 +2,10 @@
 
 Raw LanguageTool data snapshots used by [liblanguage](https://github.com/liblanguage/liblanguage).
 
-This repository contains only the original data files (XML rules and
+This repository contains the original data files (XML rules and
 disambiguation, dictionaries, synthesis data, models, word lists, manifests and
-upstream license notices) for each supported language:
+upstream license notices) for each supported language, plus the liblanguage
+extension rules described below:
 
 | Language | Directory | Upstream data |
 |---|---|---|
@@ -23,8 +24,19 @@ upstream license notices) for each supported language:
 | Catalan | `data/ca/` | LanguageTool Catalan (with `ca-ES-valencia` extras) + `catalan-pos-dict` 3.3 (LGPL-2.1 / GPL-2.0) + helper English tagger data |
 
 The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
-`data-2026.12.1-lt68`: the previous `data-2026.12-lt68` snapshot plus Asturian, Breton,
-Portuguese, German and Catalan.
+`data-2026.12.2-lt68`: the previous `data-2026.12.1-lt68` snapshot plus the Spanish
+extension rules.
+
+In addition to upstream LanguageTool resources, Spanish ships a published
+liblanguage extension file, `data/es/grammar-extension.xml` (71 rules), loaded
+after the upstream grammar/style rules (and compiled into `grammar.pack`). It
+extends the public rules with Spanish punctuation (`PUNTUACION_REPETIDA`,
+`INTERROGACION_PUNTO`), abbreviations (`ABBREVIATIONS_EEUU`), incorrect
+expressions (`ACORDARSE_DE`), style (`FORMATO_FECHA_COMPLETO`), spelling
+(`SABIA_SAVIA`), grammar (`TU_CONCORDANCIA`, `COMO_NO_TILDE`) and casing
+(`ES_CHECKCASE_*`). User or distribution custom rules are not part of this
+repository; they use the LanguageTool-compatible `grammar_custom.xml` filename
+in a data directory.
 
 ## Usage
 
@@ -47,8 +59,9 @@ $ python3 scripts/lt_data.py verify data/es
 
 ## Updating data
 
-Data files are unmodified copies of upstream LanguageTool resources. Do not edit
-them by hand. Use `scripts/lt_data.py` to record source/license/provenance
+Data files are unmodified copies of upstream LanguageTool resources, except
+`grammar-extension.xml`, which is maintained here. Do not edit the upstream files
+by hand; after editing an extension file, update its entry in `manifest.json`. Use `scripts/lt_data.py` to record source/license/provenance
 manifests and to import updated LanguageTool resources:
 
 ```console
