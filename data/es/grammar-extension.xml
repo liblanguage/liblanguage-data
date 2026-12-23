@@ -80,6 +80,97 @@
             <example>Pero, Juan...</example>
             <example>Pero, señor.</example>
         </rule>
+        <rulegroup id="VOCATIVO_COMA" name="saludo y nombre sin coma">
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token min="0" regexp="yes">[¿¡"«“—–\-]</token>
+                    <marker>
+                        <token regexp="yes">hola|adiós|chau|chao|gracias|perdón|felicidades|felicitaciones|bienvenido|bienvenida|bienvenidos|bienvenidas|oye|oiga|disculpe|disculpa</token>
+                    </marker>
+                    <token postag="NP.*" postag_regexp="yes"><exception regexp="yes">a|kitty|dios|navidad|vietnam</exception></token>
+                </pattern>
+                <message>El nombre de la persona a la que se habla (vocativo) se separa con coma.</message>
+                <suggestion><match no="3"/>,</suggestion>
+                <example correction="Hola,"><marker>Hola</marker> Juan.</example>
+                <example correction="Gracias,">¡<marker>Gracias</marker> María!</example>
+                <example>Hola, Juan.</example>
+                <example>¡Gracias a Dios!</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token min="0" regexp="yes">[¿¡"«“—–\-]</token>
+                    <marker>
+                        <token regexp="yes">hola|adiós|chau|chao|gracias|perdón|felicidades|felicitaciones|bienvenido|bienvenida|bienvenidos|bienvenidas|oye|oiga|disculpe|disculpa</token>
+                    </marker>
+                    <token regexp="yes">amigo|amiga|amigos|amigas|señor|señora|señorita|señores|señoras|caballero|caballeros|mamá|papá|abuelo|abuela|hijo|hija|hermano|hermana|tío|tía|doctor|doctora|profesor|profesora|jefe|jefa|capitán|cariño|chicos|chicas|muchachos|colegas|compañeros|compañeras|vecino|vecina|guapo|guapa|querido|querida</token>
+                </pattern>
+                <message>El nombre de la persona a la que se habla (vocativo) se separa con coma.</message>
+                <suggestion><match no="3"/>,</suggestion>
+                <example correction="Hola,"><marker>Hola</marker> amigos.</example>
+                <example>Hola a todos.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token min="0" regexp="yes">[¿¡"«“—–\-]</token>
+                    <marker>
+                        <token regexp="yes">sí|no</token>
+                    </marker>
+                    <token regexp="yes">señor|señora|señorita</token>
+                    <token regexp="yes">[.,;!?…]</token>
+                </pattern>
+                <message>El nombre de la persona a la que se habla (vocativo) se separa con coma.</message>
+                <suggestion><match no="3"/>,</suggestion>
+                <example correction="Sí,"><marker>Sí</marker> señor.</example>
+                <example>No, señora.</example>
+            </rule>
+        </rulegroup>
+        <rule id="SALUDO_PREGUNTA_COMA" name="saludo y pregunta sin coma">
+            <pattern>
+                <token postag="SENT_START"/>
+                <token min="0">¡</token>
+                <marker>
+                    <token regexp="yes">hola|oye|oiga|disculpe|disculpa|perdón</token>
+                </marker>
+                <token>¿</token>
+            </pattern>
+            <message>Antes de la pregunta se escribe una coma.</message>
+            <suggestion><match no="3"/>,</suggestion>
+            <example correction="Hola,"><marker>Hola</marker> ¿cómo estás?</example>
+            <example>Hola, ¿cómo estás?</example>
+        </rule>
+        <rulegroup id="ES_DECIR_COMA" name="«es decir» sin coma">
+            <rule>
+                <pattern>
+                    <token regexp="yes">[,;(—–]</token>
+                    <token>es</token>
+                    <marker>
+                        <token>decir</token>
+                    </marker>
+                    <token><exception regexp="yes">\p{P}+|que|algo|mucho|poco|demasiado|nada|mentiras|verdades|la|adiós</exception><exception postag="SENT_END"/></token>
+                </pattern>
+                <message>La expresión «es decir» va seguida de coma.</message>
+                <suggestion><match no="3"/>,</suggestion>
+                <example correction="decir,">Vino el jefe, es <marker>decir</marker> mi tía.</example>
+                <example>Vino el jefe, es decir, mi tía.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token>es</token>
+                    <marker>
+                        <token>decir</token>
+                    </marker>
+                    <token><exception regexp="yes">\p{P}+|que|algo|mucho|poco|demasiado|nada|mentiras|verdades|la|adiós</exception><exception postag="SENT_END"/></token>
+                </pattern>
+                <message>La expresión «es decir» va seguida de coma.</message>
+                <suggestion><match no="3"/>,</suggestion>
+                <example correction="decir,">Es <marker>decir</marker> no vino nadie.</example>
+                <example>Es decir que no vino nadie.</example>
+            </rule>
+        </rulegroup>
     </category>
 
     <category id="TYPOGRAPHY" name="Tipografía" type="typographical">
@@ -681,41 +772,15 @@
                 <token postag="V...2S.*" postag_regexp="yes"/>
                 <token>tú</token>
             </antipattern>
-            <antipattern>
-                <token>como</token>
+            <antipattern><!-- nadie más que tú puede; yo que tú lo haría; si yo fuera tú -->
+                <token regexp="yes">como|que|según|sino|excepto|salvo|menos|fuera|fuese|era|soy|es|entre|y</token>
                 <token>tú</token>
             </antipattern>
             <rule>
                 <pattern>
                     <token regexp="yes" case_sensitive="no">tú</token>
-                    <marker>
-                        <token postag="V.[IS].3S.*" postag_regexp="yes">
-                            <exception postag="VMM02S0"/>
-                        </token>
-                    </marker>
-                </pattern>
-                <message>El pronombre «tú» pide el verbo en segunda persona del singular.</message>
-                <suggestion><match no="2" postag="V(.*)3S(.*)" postag_regexp="yes" postag_replace="V$12S$2"/></suggestion>
-                <example correction="estabas">Tú <marker>estaba</marker> despierto.</example>
-                <example correction="tenías">Tú <marker>tenía</marker> las llaves.</example>
-                <example correction="sabías">Tú <marker>sabía</marker> el camino.</example>
-                <example correction="venías">Tú <marker>venía</marker> temprano.</example>
-                <example correction="fuiste">Tú <marker>fue</marker> puntual.</example>
-                <example correction="sueles">Tú <marker>suele</marker> llegar tarde.</example>
-                <example correction="vas">Tú <marker>va</marker> a cocinar.</example>
-                <example correction="haces">Tú <marker>hace</marker> la cena.</example>
-                <example>Tú estabas despierto.</example>
-                <example>Tú baila mucho.</example>
-                <example>Tú no estaba despierto.</example>
-                <example>Lo que dices tú tiene sentido.</example>
-                <example>Una persona como tú merece algo mejor.</example>
-                <example>Tú puede eso.</example>
-            </rule>
-            <rule>
-                <pattern>
-                    <token regexp="yes" case_sensitive="no">tú</token>
                     <token regexp="yes" min="1" max="2">me|te|se|nos|os|lo|la|le|los|las|les</token>
-                    <marker><token postag="V.[IS].3S.*" postag_regexp="yes"/></marker>
+                    <marker><token postag="V.[IS].3S.*" postag_regexp="yes"><exception postag="V.[IS].2S.*|N.*" postag_regexp="yes"/><exception inflected="yes">suponer</exception></token></marker>
                 </pattern>
                 <message>El pronombre «tú» pide el verbo en segunda persona del singular.</message>
                 <suggestion><match no="3" postag="V(.*)3S(.*)" postag_regexp="yes" postag_replace="V$12S$2"/></suggestion>
@@ -728,6 +793,11 @@
                 <example>Tú lo sabes arreglar.</example>
                 <example>Tú no lo sabe arreglar.</example>
                 <example>Si vas tú se va él.</example>
+                <example>Tú me diste la llave.</example>
+                <example>Tú lo viste.</example>
+                <example>¿Vas a pagar tú la cuenta?</example>
+                <example>Una persona como tú se merece algo mejor.</example>
+                <example>Yo que tú me quedaría.</example>
             </rule>
             <rule>
                 <pattern>
@@ -745,25 +815,9 @@
                 <example correction="sabes">Tú <marker>sabe</marker> nadar.</example>
                 <example correction="deseas">Tú <marker>desea</marker> llegar tarde.</example>
                 <example>Tú puede eso.</example>
+                <example>Nadie más que tú puede hacerlo.</example>
                 <example>Tú quiere que llueva.</example>
                 <example>Tú puede no salir.</example>
-            </rule>
-            <rule>
-                <pattern>
-                    <token regexp="yes" case_sensitive="no">tú</token>
-                    <marker>
-                        <token regexp="yes" case_sensitive="no">empieza|comienza|vuelve</token>
-                    </marker>
-                    <token>a</token>
-                    <token postag="VMN.*" postag_regexp="yes"/>
-                </pattern>
-                <message>El pronombre «tú» pide el verbo en segunda persona del singular.</message>
-                <suggestion><match no="2" postag="V(.*)3S(.*)" postag_regexp="yes" postag_replace="V$12S$2"/></suggestion>
-                <example correction="empiezas">Tú <marker>empieza</marker> a pintar.</example>
-                <example correction="comienzas">Tú <marker>comienza</marker> a pintar.</example>
-                <example correction="vuelves">Tú <marker>vuelve</marker> a cocinar.</example>
-                <example>Tú empieza eso.</example>
-                <example>Tú termina de leer.</example>
             </rule>
         </rulegroup>
         <rulegroup id="COMO_NO_TILDE" name="«cómo» con tilde innecesaria">
@@ -858,25 +912,6 @@
                 <example correction="iba">Dijo que <marker>iban</marker> a haber muchas personas.</example>
                 <example>Va a haber cambios importantes.</example>
                 <example>Van a haber terminado para entonces.</example>
-            </rule>
-            <rule>
-                <pattern>
-                    <marker>
-                        <token postag="V...3P.*" postag_regexp="yes" inflected="yes" regexp="yes">poder|deber|soler</token>
-                    </marker>
-                    <token min="0">de</token>
-                    <token>haber</token>
-                    <token postag="D[IN].*|Z.*|NC.*|AQ.*" postag_regexp="yes">
-                        <exception postag="V.P.*" postag_regexp="yes"/>
-                        <exception regexp="yes">sido|estado</exception>
-                    </token>
-                </pattern>
-                <message>El verbo «haber» es impersonal cuando indica existencia: el auxiliar va en singular.</message>
-                <suggestion><match no="1" postag="V(...)3P(.*)" postag_regexp="yes" postag_replace="V$13S$2"/></suggestion>
-                <example correction="Puede"><marker>Pueden</marker> haber problemas.</example>
-                <example correction="Debe"><marker>Deben</marker> de haber muchas personas.</example>
-                <example>Puede haber problemas.</example>
-                <example>Pueden haber llegado tarde.</example>
             </rule>
         </rulegroup>
         <rulegroup id="HACER_IMPERSONAL_TIEMPO" name="hacen tres años que -> hace tres años que">

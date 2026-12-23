@@ -28,7 +28,7 @@ The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
 extension rules.
 
 In addition to upstream LanguageTool resources, Spanish ships a published
-liblanguage extension file, `data/es/grammar-extension.xml` (75 rules), loaded
+liblanguage extension file, `data/es/grammar-extension.xml` (78 rules), loaded
 after the upstream grammar/style rules (and compiled into `grammar.pack`). It
 extends the public rules with Spanish punctuation (`PUNTUACION_REPETIDA`,
 `INTERROGACION_PUNTO`), abbreviations (`ABBREVIATIONS_EEUU`), incorrect
