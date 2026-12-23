@@ -5,7 +5,7 @@
   "language": "es",
   "source": "LanguageTool",
   "license": "LGPL-2.1",
-  "provenance": "LanguageTool 6.8 data (December 2026) plus liblanguage public extension rules (grammar-extension.xml, LGPL-2.1-or-later)",
+  "provenance": "LanguageTool 6.8 data (December 2026) plus liblanguage public extension rules (grammar-extension.xml, grammar-fixes.xml, LGPL-2.1-or-later)",
   "files": {
     "LICENSE-LanguageTool.txt": {
       "size": 26432,
@@ -90,6 +90,10 @@
     "grammar-extension.xml": {
       "size": 91772,
       "sha256": "b8d30cd2e69daec34ce5abaa5ec1aef9b5e420aabd90ac85e38c2cc23538f938"
+    },
+    "grammar-fixes.xml": {
+      "size": 827,
+      "sha256": "3d63e133c92aabfeea2fd6c708ec3eea741651b51d37019663a638f5f856c51a"
     },
     "grammar.xml": {
       "size": 2138747,

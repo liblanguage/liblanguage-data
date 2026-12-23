@@ -24,8 +24,8 @@ extension rules described below:
 | Catalan | `data/ca/` | LanguageTool Catalan (with `ca-ES-valencia` extras) + `catalan-pos-dict` 3.3 (LGPL-2.1 / GPL-2.0) + helper English tagger data |
 
 The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
-`data-2026.12.5-lt68`: the previous `data-2026.12.4-lt68` snapshot plus more
-obvious Spanish error rules.
+`data-2026.12.6-lt68`: the previous `data-2026.12.5-lt68` snapshot plus the
+first fixes to Spanish LanguageTool rules (`grammar-fixes.xml`).
 
 In addition to upstream LanguageTool resources, Spanish ships a published
 liblanguage extension file, `data/es/grammar-extension.xml` (85 rules), loaded
@@ -37,6 +37,12 @@ expressions (`ACORDARSE_DE`), style (`FORMATO_FECHA_COMPLETO`), spelling
 (`ES_CHECKCASE_*`). User or distribution custom rules are not part of this
 repository; they use the LanguageTool-compatible `grammar_custom.xml` filename
 in a data directory.
+
+`data/es/grammar-fixes.xml` holds fixes to rules of LanguageTool, so that
+`grammar.xml` stays an unmodified copy. Each `<fix rule="ID">` or
+`<fix rule="ID[n]">` adds antipatterns and examples to a rule that is already
+loaded. New rules go in `grammar-extension.xml`. Versions of liblanguage that do
+not know the file ignore it.
 
 ## Usage
 
@@ -60,8 +66,8 @@ $ python3 scripts/lt_data.py verify data/es
 ## Updating data
 
 Data files are unmodified copies of upstream LanguageTool resources, except
-`grammar-extension.xml`, which is maintained here. Do not edit the upstream files
-by hand; after editing an extension file, update its entry in `manifest.json`. Use `scripts/lt_data.py` to record source/license/provenance
+`grammar-extension.xml` and `grammar-fixes.xml`, which are maintained here. Do not edit
+the upstream files by hand; after editing one of these two, update its entry in `manifest.json`. Use `scripts/lt_data.py` to record source/license/provenance
 manifests and to import updated LanguageTool resources:
 
 ```console

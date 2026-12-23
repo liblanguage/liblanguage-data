@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Fixes of liblanguage to rules of LanguageTool (Spanish).
+  Each <fix rule="ID"> or <fix rule="ID[n]"> adds antipatterns and examples to
+  a rule that is already loaded, so grammar.xml stays identical to upstream.
+  New rules go in grammar-extension.xml. This file is loaded after it (and
+  compiled into grammar.pack). Licensed under LGPL-2.1-or-later.
+-->
+<rules lang="es">
+    <!-- "sea" is tagged as a conjunction too: "sea... sea..." -->
+    <fix rule="CONTINUA[4]">
+        <antipattern>
+            <token>sea</token>
+            <token regexp="yes">continua|perpetua</token>
+        </antipattern>
+        <example>Halle una función tal que esta sea continua.</example>
+        <example>Es necesario que la derivada sea continua en ese punto.</example>
+    </fix>
+</rules>
