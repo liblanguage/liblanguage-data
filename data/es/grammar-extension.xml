@@ -952,6 +952,149 @@
             <example>¿Ves a Juan?</example>
             <example>Ves a mucha gente.</example>
         </rule>
+        <rulegroup id="SUJETO_VERBO_NUMERO" name="sujeto y verbo con distinto número">
+            <antipattern><!-- El objetivo deben ser los programas -->
+                <token postag="V.[IS].3P.*" postag_regexp="yes"/>
+                <token min="0">a</token>
+                <token>ser</token>
+            </antipattern>
+            <antipattern><!-- La decisión deben tomarla ustedes -->
+                <token postag="V.[IS].3P.*" postag_regexp="yes" skip="3"/>
+                <token regexp="yes">ustedes|ellos|ellas</token>
+            </antipattern>
+            <antipattern><!-- La comprobación deben hacerla los técnicos -->
+                <token postag="V.[IS].3P.*" postag_regexp="yes"/>
+                <token min="0">de</token>
+                <token regexp="yes">.+r(la|lo|las|los)</token>
+                <token min="0">a</token>
+                <token min="0">cabo</token>
+                <token postag="D.*|Z.*" postag_regexp="yes"/>
+            </antipattern>
+            <antipattern><!-- Mi desafío no han sido los traficantes -->
+                <token postag="V.[IS].3P.*" postag_regexp="yes"/>
+                <token>sido</token>
+                <token postag="D.*" postag_regexp="yes"/>
+            </antipattern>
+            <antipattern><!-- Las aguas puede que se originen -->
+                <token>puede</token>
+                <token>que</token>
+            </antipattern>
+            <antipattern><!-- Los caminos cuesta arriba -->
+                <token>cuesta</token>
+                <token regexp="yes">arriba|abajo</token>
+            </antipattern>
+            <antipattern><!-- Las políticas externa y militar -->
+                <token postag="NC.P.*" postag_regexp="yes"/>
+                <token postag="V.[IS].3S.*" postag_regexp="yes"/>
+                <token>y</token>
+                <token postag="AQ.*" postag_regexp="yes"/>
+            </antipattern>
+            <antipattern><!-- apellidos: el informe van Hulten -->
+                <token>van</token>
+                <token regexp="yes" case_sensitive="yes">\p{Lu}.*|de[nr]?</token>
+            </antipattern>
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token min="0" regexp="yes">[¿¡"«“—–\-]</token>
+                    <token min="0" regexp="yes">pero|y|porque|aunque|si|cuando</token>
+                    <token regexp="yes">los|las|estos|estas|esos|esas|aquellos|aquellas|mis|tus|sus|nuestros|nuestras|vuestros|vuestras</token>
+                    <token postag="NC.[P].*" postag_regexp="yes"><exception postag="NC.[SN].*|NP.*|V.*" postag_regexp="yes"/><exception regexp="yes">.*[\d%].*</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception><exception inflected="yes" regexp="yes">segundo|minuto|hora|día|noche|mañana|tarde|madrugada|semana|mes|año|década|siglo|lunes|martes|miércoles|jueves|viernes|sábado|domingo|vez|momento|temporada|verano|invierno|otoño|primavera|época|instante|fin|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|mediodía|medianoche|ayer</exception></token>
+                    <token min="0" postag="AQ..[PN].*|V.P..P.*" postag_regexp="yes"/>
+                    <token min="0">no</token>
+                    <token min="0" max="2" regexp="yes">me|te|se|nos|os</token>
+                    <marker>
+                        <token postag="V.[IS].3S.*" postag_regexp="yes"><exception postag="N.*|A.*|SP.*|D.*|P.*|C.*|R.*|V.[NGP].*|V.SP3S.*|V.[IS].2.*|V.[IS].3P.*" postag_regexp="yes"/><exception regexp="yes">segunda|suicida</exception><exception inflected="yes" regexp="yes">ser|parecer|haber|suponer|tratar|hacer|saber</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception></token>
+                    </marker>
+                </pattern>
+                <message>El sujeto está en plural: el verbo también debe ir en plural.</message>
+                <suggestion><match no="9" postag="V(...)3S(.*)" postag_regexp="yes" postag_replace="V$13P$2"/></suggestion>
+                <example correction="juegan">Los niños <marker>juega</marker> en el parque.</example>
+                <example correction="dijeron">Mis vecinos no me <marker>dijo</marker> nada.</example>
+                <example correction="estaban">Los perros <marker>estaba</marker> dormidos.</example>
+                <example>Los niños juegan en el parque.</example>
+                <example>Los lunes trabaja en casa.</example>
+                <example>Los precios los establece la oficina.</example>
+                <example>Estas normas hay que cumplirlas.</example>
+                <example>Los efectos derrame preocupan.</example>
+                <example>Los caminos cuesta arriba cansan.</example>
+                <example>Las lluvias puede que vuelvan.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token min="0" regexp="yes">[¿¡"«“—–\-]</token>
+                    <token min="0" regexp="yes">pero|porque|aunque|si|cuando</token>
+                    <token regexp="yes">el|la|este|esta|ese|esa|aquel|aquella|mi|tu|su|nuestro|nuestra|vuestro|vuestra</token>
+                    <token postag="NC.[S].*" postag_regexp="yes"><exception postag="NC.[PN].*|NP.*|V.*" postag_regexp="yes"/><exception regexp="yes">.*[\d%].*</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception><exception inflected="yes" regexp="yes">segundo|minuto|hora|día|noche|mañana|tarde|madrugada|semana|mes|año|década|siglo|lunes|martes|miércoles|jueves|viernes|sábado|domingo|vez|momento|temporada|verano|invierno|otoño|primavera|época|instante|fin|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|mediodía|medianoche|ayer|mayoría|minoría|parte|resto|mitad|tercio|cuarto|quinto|décimo|grupo|conjunto|serie|par|docena|decena|centenar|millar|millón|cantidad|número|multitud|infinidad|tipo|clase|total|totalidad|porcentaje|montón|puñado|pareja|matrimonio|ciento|sinfín|variedad|gama|generalidad|banda|dúo|trío|cómo|porqué|qué|cuándo|verdad</exception></token>
+                    <token min="0" postag="AQ..[SN].*|V.P..S.*" postag_regexp="yes"/>
+                    <token min="0">no</token>
+                    <token min="0" max="2" regexp="yes">me|te|se|nos|os</token>
+                    <marker>
+                        <token postag="V.[IS].3P.*" postag_regexp="yes"><exception postag="N.*|A.*|SP.*|D.*|P.*|C.*|R.*|V.[NGP].*|V.[IS].2.*|V.[IS].3S.*" postag_regexp="yes"/><exception inflected="yes" regexp="yes">ser|parecer</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception></token>
+                    </marker>
+                </pattern>
+                <message>El sujeto está en singular: el verbo también debe ir en singular.</message>
+                <suggestion><match no="9" postag="V(...)3P(.*)" postag_regexp="yes" postag_replace="V$13S$2"/></suggestion>
+                <example correction="dice">La gente <marker>dicen</marker> que sí.</example>
+                <example>El problema son los datos.</example>
+                <example>El año pasado hicieron obras.</example>
+                <example>La culpa la tienen los bancos.</example>
+                <example>La decisión deben tomarla ustedes.</example>
+                <example>Nuestro objetivo deben ser los barrios.</example>
+                <example>El informe van Hulten fue aprobado.</example>
+                <example>El problema no han sido los vecinos.</example>
+                <example>El plan deben llevarlo a cabo los vecinos.</example>
+                <example>y su novia quieren viajar.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token min="0" regexp="yes">[¿¡"«“—–\-]</token>
+                    <token min="0" regexp="yes">pero|porque|aunque|si|cuando</token>
+                    <token regexp="yes">el|la|este|esta|ese|esa|aquel|aquella|mi|tu|su|nuestro|nuestra|vuestro|vuestra</token>
+                    <token postag="NC.[S].*" postag_regexp="yes"><exception postag="NC.[PN].*|NP.*|V.*" postag_regexp="yes"/><exception regexp="yes">.*[\d%].*</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception><exception inflected="yes" regexp="yes">segundo|minuto|hora|día|noche|mañana|tarde|madrugada|semana|mes|año|década|siglo|lunes|martes|miércoles|jueves|viernes|sábado|domingo|vez|momento|temporada|verano|invierno|otoño|primavera|época|instante|fin|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|mediodía|medianoche|ayer|mayoría|minoría|parte|resto|mitad|tercio|cuarto|quinto|décimo|grupo|conjunto|serie|par|docena|decena|centenar|millar|millón|cantidad|número|multitud|infinidad|tipo|clase|total|totalidad|porcentaje|montón|puñado|pareja|matrimonio|ciento|sinfín|variedad|gama|generalidad|banda|dúo|trío|cómo|porqué|qué|cuándo|verdad</exception></token>
+                    <token>de</token>
+                    <token min="0" regexp="yes">los|las|estos|estas|esos|esas|aquellos|aquellas|mis|tus|sus|nuestros|nuestras|vuestros|vuestras</token>
+                    <token postag="NC.[P].*" postag_regexp="yes"><exception postag="NC.[SN].*|NP.*|V.*" postag_regexp="yes"/><exception regexp="yes">.*[\d%].*</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception></token>
+                    <token min="0" postag="AQ..[PN].*|V.P..P.*" postag_regexp="yes"/>
+                    <token min="0">no</token>
+                    <token min="0" max="2" regexp="yes">me|te|se|nos|os</token>
+                    <marker>
+                        <token postag="V.[IS].3P.*" postag_regexp="yes"><exception postag="N.*|A.*|SP.*|D.*|P.*|C.*|R.*|V.[NGP].*|V.[IS].2.*|V.[IS].3S.*" postag_regexp="yes"/><exception inflected="yes" regexp="yes">ser|parecer</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception></token>
+                    </marker>
+                </pattern>
+                <message>El sujeto está en singular: el verbo también debe ir en singular.</message>
+                <suggestion><match no="12" postag="V(...)3P(.*)" postag_regexp="yes" postag_replace="V$13S$2"/></suggestion>
+                <example correction="molesta">El ruido de los coches <marker>molestan</marker> a los vecinos.</example>
+                <example>La mayoría de los alumnos aprobaron el examen.</example>
+                <example>El 90% de los niños juegan en la calle.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag="SENT_START"/>
+                    <token min="0" regexp="yes">[¿¡"«“—–\-]</token>
+                    <token min="0" regexp="yes">pero|porque|aunque|si|cuando</token>
+                    <token regexp="yes">el|la|este|esta|ese|esa|aquel|aquella|mi|tu|su|nuestro|nuestra|vuestro|vuestra</token>
+                    <token postag="NC.[S].*" postag_regexp="yes"><exception postag="NC.[PN].*|NP.*|V.*" postag_regexp="yes"/><exception regexp="yes">.*[\d%].*</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception><exception inflected="yes" regexp="yes">segundo|minuto|hora|día|noche|mañana|tarde|madrugada|semana|mes|año|década|siglo|lunes|martes|miércoles|jueves|viernes|sábado|domingo|vez|momento|temporada|verano|invierno|otoño|primavera|época|instante|fin|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|mediodía|medianoche|ayer|mayoría|minoría|parte|resto|mitad|tercio|cuarto|quinto|décimo|grupo|conjunto|serie|par|docena|decena|centenar|millar|millón|cantidad|número|multitud|infinidad|tipo|clase|total|totalidad|porcentaje|montón|puñado|pareja|matrimonio|ciento|sinfín|variedad|gama|generalidad|banda|dúo|trío|cómo|porqué|qué|cuándo|verdad</exception></token>
+                    <token>de</token>
+                    <token min="0" regexp="yes">los|las|estos|estas|esos|esas|aquellos|aquellas|mis|tus|sus|nuestros|nuestras|vuestros|vuestras</token>
+                    <token postag="NC.[P].*" postag_regexp="yes"><exception postag="NC.[SN].*|NP.*|V.*" postag_regexp="yes"/><exception regexp="yes">.*[\d%].*</exception><exception regexp="yes" case_sensitive="yes">\p{Lu}.*</exception></token>
+                    <token min="0" postag="AQ..[PN].*|V.P..P.*" postag_regexp="yes"/>
+                    <token min="0">no</token>
+                    <marker>
+                        <token inflected="yes" postag="V.[IS].3P.*" postag_regexp="yes">ser</token>
+                    </marker>
+                    <token min="0" regexp="yes">muy|más|tan|bastante|demasiado</token>
+                    <token postag="AQ..P.*" postag_regexp="yes"><exception postag="N.*" postag_regexp="yes"/></token>
+                </pattern>
+                <message>El sujeto está en singular: el verbo también debe ir en singular.</message>
+                <suggestion><match no="11" postag="V(...)3P(.*)" postag_regexp="yes" postag_replace="V$13S$2"/></suggestion>
+                <example correction="es">El problema de los datos <marker>son</marker> graves.</example>
+                <example>La mayoría de los datos son graves.</example>
+                <example>El tema de las charlas son los datos.</example>
+            </rule>
+        </rulegroup>
     </category>
 
     <category id="CASING" name="Mayúsculas y minúsculas" type="typographical">
