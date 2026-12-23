@@ -24,11 +24,11 @@ extension rules described below:
 | Catalan | `data/ca/` | LanguageTool Catalan (with `ca-ES-valencia` extras) + `catalan-pos-dict` 3.3 (LGPL-2.1 / GPL-2.0) + helper English tagger data |
 
 The current snapshot is **LanguageTool 6.8-compatible (December 2026)**, tagged
-`data-2026.12.4-lt68`: the previous `data-2026.12.3-lt68` snapshot plus a second
-corpus pass over the Spanish extension rules.
+`data-2026.12.5-lt68`: the previous `data-2026.12.4-lt68` snapshot plus more
+obvious Spanish error rules.
 
 In addition to upstream LanguageTool resources, Spanish ships a published
-liblanguage extension file, `data/es/grammar-extension.xml` (78 rules), loaded
+liblanguage extension file, `data/es/grammar-extension.xml` (85 rules), loaded
 after the upstream grammar/style rules (and compiled into `grammar.pack`). It
 extends the public rules with Spanish punctuation (`PUNTUACION_REPETIDA`,
 `INTERROGACION_PUNTO`), abbreviations (`ABBREVIATIONS_EEUU`), incorrect

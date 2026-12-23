@@ -484,6 +484,35 @@
                 <example>Están acordando que el pago sea mensual.</example>
             </rule>
         </rulegroup>
+        <rule id="A_MENOS_DE_QUE" name="a menos de que -> a menos que">
+            <pattern>
+                <marker>
+                    <token>a</token>
+                    <token>menos</token>
+                    <token>de</token>
+                    <token>que</token>
+                </marker>
+            </pattern>
+            <message>La locución es «a menos que», sin «de».</message>
+            <suggestion>a menos que</suggestion>
+            <example correction="a menos que">No saldremos <marker>a menos de que</marker> deje de llover.</example>
+            <example>No saldremos a menos que deje de llover.</example>
+        </rule>
+        <rule id="TENER_EN_CUENTA_DE_QUE" name="tener en cuenta de que -> tener en cuenta que">
+            <pattern>
+                <token inflected="yes">tener</token>
+                <token>en</token>
+                <token>cuenta</token>
+                <marker>
+                    <token>de</token>
+                    <token>que</token>
+                </marker>
+            </pattern>
+            <message>La expresión es «tener en cuenta que», sin «de».</message>
+            <suggestion>que</suggestion>
+            <example correction="que">Hay que tener en cuenta <marker>de que</marker> es importante.</example>
+            <example>Hay que tener en cuenta que es importante.</example>
+        </rule>
     </category>
 
     <category id="STYLE" name="Estilo" type="style">
@@ -705,62 +734,69 @@
         <rulegroup id="INTERROGATIVA_INDIRECTA_TILDE" name="dime donde -> dime dónde">
             <rule>
                 <pattern>
-                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame</token>
+                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame|sé|sabes|sabe|sabemos|sabéis|saben|saber|pregunta|preguntar|preguntó|preguntaron|averigua|averiguar|averiguó|descubre|descubrir|descubrió|entiende|entender|entiendo|comprende|comprender|comprendo|recuerda|recordar|recuerdo|olvida|olvidar|olvidé|olvidó|decide|decidir|decidió|elige|elegir|eligió|determina|determinar|determinó</token>
                     <marker>
                         <token>donde</token>
                     </marker>
                     <token min="0">no</token>
                     <token min="0" max="2" regexp="yes">me|te|se|nos|os|lo|la|los|las|le|les</token>
-                    <token postag="V.I.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
+                    <token postag="V.I.*|V.N.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
                 </pattern>
                 <message>En las interrogativas indirectas se escribe «dónde», con tilde.</message>
                 <suggestion>dónde</suggestion>
                 <example correction="dónde">Dime <marker>donde</marker> vives.</example>
+                <example correction="dónde">No sé <marker>donde</marker> ir.</example>
+                <example correction="dónde">Quiero saber <marker>donde</marker> está.</example>
                 <example>Dime dónde vives.</example>
             </rule>
             <rule>
                 <pattern>
-                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame</token>
+                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame|sé|sabes|sabe|sabemos|sabéis|saben|saber|pregunta|preguntar|preguntó|preguntaron|averigua|averiguar|averiguó|descubre|descubrir|descubrió|entiende|entender|entiendo|comprende|comprender|comprendo|recuerda|recordar|recuerdo|olvida|olvidar|olvidé|olvidó|decide|decidir|decidió|elige|elegir|eligió|determina|determinar|determinó</token>
                     <marker>
                         <token>como</token>
                     </marker>
                     <token min="0">no</token>
                     <token min="0" max="2" regexp="yes">me|te|se|nos|os|lo|la|los|las|le|les</token>
-                    <token postag="V.I.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
+                    <token postag="V.I.*|V.N.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
                 </pattern>
                 <message>En las interrogativas indirectas se escribe «cómo», con tilde.</message>
                 <suggestion>cómo</suggestion>
                 <example correction="cómo">Cuéntame <marker>como</marker> te fue.</example>
+                <example correction="cómo">Quiero saber <marker>como</marker> se hace.</example>
                 <example>Hazlo como quieras.</example>
             </rule>
             <rule>
                 <pattern>
-                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame</token>
+                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame|sé|sabes|sabe|sabemos|sabéis|saben|saber|pregunta|preguntar|preguntó|preguntaron|averigua|averiguar|averiguó|descubre|descubrir|descubrió|olvida|olvidar|olvidé|olvidó|decide|decidir|decidió|elige|elegir|eligió|determina|determinar|determinó</token>
                     <marker>
                         <token>cuando</token>
                     </marker>
                     <token min="0">no</token>
                     <token min="0" max="2" regexp="yes">me|te|se|nos|os|lo|la|los|las|le|les</token>
-                    <token postag="V.I.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
+                    <token postag="V.I.*|V.N.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
                 </pattern>
                 <message>En las interrogativas indirectas se escribe «cuándo», con tilde.</message>
                 <suggestion>cuándo</suggestion>
                 <example correction="cuándo">Dime <marker>cuando</marker> vienes.</example>
+                <example correction="cuándo">No sé <marker>cuando</marker> venir.</example>
                 <example>Dime cuando llegues.</example>
+                <example>Todavía recuerdo cuando sucedió.</example>
+                <example>No le entiendo cuando ofrece garantías.</example>
             </rule>
             <rule>
                 <pattern>
-                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame</token>
+                    <token regexp="yes">dime|díme|dinos|dígame|díganme|decime|decinos|cuéntame|cuéntanos|contame|explícame|explícanos|explicame|sé|sabes|sabe|sabemos|sabéis|saben|saber|pregunta|preguntar|preguntó|preguntaron|averigua|averiguar|averiguó|descubre|descubrir|descubrió|entiende|entender|entiendo|comprende|comprender|comprendo|recuerda|recordar|recuerdo|olvida|olvidar|olvidé|olvidó|decide|decidir|decidió|elige|elegir|eligió|determina|determinar|determinó</token>
                     <marker>
                         <token>quien</token>
                     </marker>
                     <token min="0">no</token>
                     <token min="0" max="2" regexp="yes">me|te|se|nos|os|lo|la|los|las|le|les</token>
-                    <token postag="V.I.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
+                    <token postag="V.I.*|V.N.*" postag_regexp="yes"><exception postag="V.S.*|SP.*" postag_regexp="yes"/></token>
                 </pattern>
                 <message>En las interrogativas indirectas se escribe «quién», con tilde.</message>
                 <suggestion>quién</suggestion>
                 <example correction="quién">Dime <marker>quien</marker> es.</example>
+                <example correction="quién">No sé <marker>quien</marker> lo hizo.</example>
                 <example>Dime quién es.</example>
             </rule>
         </rulegroup>
@@ -1153,6 +1189,68 @@
                 <example>El tema de las charlas son los datos.</example>
             </rule>
         </rulegroup>
+        <rulegroup id="APOCOPE" name="apócope de alguno, ninguno y cualquiera">
+            <rule>
+                <pattern>
+                    <marker><token>alguno</token></marker>
+                    <token postag="NCMS.*" postag_regexp="yes"><exception postag="A.*|V.*" postag_regexp="yes"/></token>
+                </pattern>
+                <message>Ante un sustantivo masculino singular, «alguno» se apocopa en «algún».</message>
+                <suggestion>algún</suggestion>
+                <example correction="Algún"><marker>Alguno</marker> día lo haré.</example>
+                <example>Algún día lo haré.</example>
+                <example>Alguno de ellos vendrá.</example>
+                <example>No hay material alguno conocido.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <marker><token>ninguno</token></marker>
+                    <token postag="NCMS.*" postag_regexp="yes"><exception postag="A.*|V.*" postag_regexp="yes"/></token>
+                </pattern>
+                <message>Ante un sustantivo masculino singular, «ninguno» se apocopa en «ningún».</message>
+                <suggestion>ningún</suggestion>
+                <example correction="Ningún"><marker>Ninguno</marker> hombre puede hacerlo.</example>
+                <example>Ningún hombre puede hacerlo.</example>
+                <example>Ninguno de ellos puede hacerlo.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <marker><token>cualquiera</token></marker>
+                    <token postag="NC.[S].*" postag_regexp="yes"><exception postag="A.*|V.*" postag_regexp="yes"/></token>
+                </pattern>
+                <message>Ante un sustantivo singular, «cualquiera» se apocopa en «cualquier».</message>
+                <suggestion>cualquier</suggestion>
+                <example correction="Cualquier"><marker>Cualquiera</marker> persona puede hacerlo.</example>
+                <example>Cualquier persona puede hacerlo.</example>
+                <example>Cualquiera de ellos puede hacerlo.</example>
+            </rule>
+        </rulegroup>
+        <rule id="COMPARATIVO_DOBLE" name="más mejor / más peor">
+            <pattern>
+                <marker>
+                    <token>más</token>
+                    <token regexp="yes">mejor|peor</token>
+                </marker>
+            </pattern>
+            <message>«Mejor» y «peor» ya son comparativos: no se les antepone «más».</message>
+            <suggestion><match no="2"/></suggestion>
+            <example correction="mejor">Este libro es <marker>más mejor</marker> que el otro.</example>
+            <example correction="peor">Este libro es <marker>más peor</marker> que el otro.</example>
+            <example>Este libro es mejor que el otro.</example>
+            <example>Este libro es peor que el otro.</example>
+        </rule>
+        <rule id="A_LA_GENTE_LES" name="a la gente le">
+            <pattern>
+                <token>a</token>
+                <token>la</token>
+                <token>gente</token>
+                <marker><token>les</token></marker>
+            </pattern>
+            <message>«Gente» es singular: el pronombre es «le».</message>
+            <suggestion>le</suggestion>
+            <example correction="le">A la gente <marker>les</marker> gusta la música.</example>
+            <example>A la gente le gusta la música.</example>
+        </rule>
     </category>
 
     <category id="CASING" name="Mayúsculas y minúsculas" type="typographical">
